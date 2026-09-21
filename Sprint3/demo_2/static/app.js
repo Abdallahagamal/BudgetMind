@@ -1,5 +1,6 @@
 /* BudgetMind Classification Layer — demo front-end.
-   Every number rendered here comes from POST /api/classify. There are no
+   Every number rendered here comes from the classifier backend (POST
+   /api/classify, or the in-browser backend in the static build). There are no
    canned results: the staged reveal is purely presentational and never runs
    ahead of the server's actual response. */
 
@@ -40,6 +41,18 @@
     "Identifying domain",
   ];
 
+  // The page talks to the Python server by default. The static (Vercel) build
+  // sets window.BudgetMindBackend to run the same encoder and v3.3 weights
+  // in the browser instead; see Sprint3/demo_2/browser/.
+  const backend = window.BudgetMindBackend || {
+    async health() {
+      const res = await fetch("/api/health");
+      const data = await res.json();
+      return res.ok ? data : { ok: false };
+    },
+    classify: (prompt) => classifyViaServer(prompt),
+  };
+
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
   const reducedMotion =
@@ -49,9 +62,8 @@
 
   async function checkHealth() {
     try {
-      const res = await fetch("/api/health");
-      const data = await res.json();
-      if (!res.ok || !data.ok) throw new Error();
+      const data = await backend.health((text) => { buildText.textContent = text; });
+      if (!data.ok) throw new Error();
       build.dataset.ok = "true";
       buildText.textContent = `${data.model_version} · ${data.encoder}`;
     } catch {
@@ -190,6 +202,10 @@
   let busy = false;
 
   async function classify(prompt) {
+    return backend.classify(prompt);
+  }
+
+  async function classifyViaServer(prompt) {
     const res = await fetch("/api/classify", {
       method: "POST",
       headers: { "Content-Type": "application/json" },

@@ -27,3 +27,6 @@ mech_flags.json
 scratch/
 tmp/
 build/
+
+# ---- demo static build (regenerate with Sprint3/demo_2/build_web.py) ----
+Sprint3/demo_2/web/

@@ -5,8 +5,9 @@ trained BudgetMind classifiers label it by **type**, **complexity** and **domain
 with the confidence and decision margin each classifier actually produced.
 
 Every prediction on the page is computed live. Nothing is hardcoded, cached,
-pre-computed or simulated, and the demo contains no second classifier
-implementation — it calls the same Sprint 2 inference code the pipeline uses.
+pre-computed or simulated. The local server calls the same Sprint 2 inference
+code the pipeline uses; the public version reproduces it in the browser (see
+below).
 
 ## Running it
 
@@ -17,6 +18,30 @@ python3 Sprint3/demo_2/server.py --port 8077 --host 0.0.0.0
 
 The encoder and the three classifiers are loaded once at start-up, so the first
 page load is ready to classify immediately. Warm requests take roughly 120 ms.
+
+## Public version (Vercel)
+
+Live at **https://budgetmind-demo.vercel.app**.
+
+Vercel cannot run the Python server (torch + sentence-transformers is far over
+its function size limit), so the public build runs inference in the visitor's
+browser instead:
+
+- the same `all-MiniLM-L6-v2` encoder, as its full-precision ONNX export via
+  transformers.js, pinned to a fixed revision;
+- the three v3.3 classifiers as their fitted `coef_` / `intercept_`, exported
+  unchanged to `models.json` and applied as softmax(Wx + b).
+
+On 22 test prompts (the seven examples plus fifteen others, including long and
+non-English ones) it matches the Python server on every label, with confidence
+and margin within 0.00005. The quantized encoder variants do not match (they
+flip labels), so they are not used. The first visit downloads the ~90 MB encoder
+once; browsers cache it after that.
+
+```bash
+python3 Sprint3/demo_2/build_web.py          # writes Sprint3/demo_2/web/
+cd Sprint3/demo_2/web && vercel deploy --prod
+```
 
 ## Models used
 
@@ -53,6 +78,8 @@ the runner-up's. A low margin means the classifier nearly chose something else.
 | `descriptions.py` | Presentation-only label explanations, taken from the Sprint 1 taxonomy guidelines. |
 | `server.py`       | Starlette routes and error handling. |
 | `static/`         | `index.html`, `style.css`, `app.js` — the UI. |
+| `browser/`        | `browser-backend.js` — in-browser inference for the public build. |
+| `build_web.py`    | Builds the public site into `web/` (generated, not committed). |
 
 ## API
 
