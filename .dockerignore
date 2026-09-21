@@ -1,0 +1,26 @@
+# Keep the build context minimal. The Dockerfile COPYs specific paths, but
+# everything below would otherwise be uploaded to the daemon on every build.
+.git
+.gitignore
+**/__pycache__
+**/*.pyc
+.DS_Store
+**/.DS_Store
+
+# No data, notebooks or training artefacts belong in the image.
+Sprint1/
+Sprint2/results/
+Sprint2/models/
+Sprint3/dataset_v3/*.jsonl
+Sprint3/dataset_v3/src/
+Sprint3/dataset_v3/results_v3_3/
+Sprint3/dataset_v3/*.md
+Sprint3/dataset_v3/*.json
+docs/
+
+# Never bake credentials into an image.
+.env
+*.env
+**/secrets*
+*.pem
+*.key

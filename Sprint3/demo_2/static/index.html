@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BudgetMind Classification Layer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wordmark">
+    <span class="mark">BudgetMind</span>
+    <span class="rule" aria-hidden="true"></span>
+    <span class="sub">Classification Layer</span>
+  </div>
+  <div class="supporters">
+    <p class="label">Supported by</p>
+    <span class="ms-logo">
+      <svg width="20" height="20" viewBox="0 0 22 22" role="img" aria-label="Microsoft">
+        <rect x="0"  y="0"  width="10" height="10" fill="#F25022"/>
+        <rect x="12" y="0"  width="10" height="10" fill="#7FBA00"/>
+        <rect x="0"  y="12" width="10" height="10" fill="#00A4EF"/>
+        <rect x="12" y="12" width="10" height="10" fill="#FFB900"/>
+      </svg>
+      <span class="ms-name">Microsoft</span>
+    </span>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <h1>Every prompt gets read<br><em>three ways</em> before it is routed.</h1>
+    <p class="lede">
+      One sentence-embedding pass, three trained classifiers. The layer decides what
+      <span class="hl t">kind</span> of work a prompt is, how <span class="hl c">hard</span> it
+      is, and which <span class="hl d">domain</span> it belongs to — and those three answers
+      are what downstream routing spends its budget on.
+    </p>
+  </section>
+
+  <section class="console" aria-labelledby="input-heading">
+    <div class="console-head">
+      <h2 id="input-heading" class="eyebrow">Prompt</h2>
+      <div class="build" id="build">
+        <span class="dot" id="status-dot" aria-hidden="true"></span>
+        <span id="build-text">connecting…</span>
+      </div>
+    </div>
+
+    <form id="classify-form" novalidate>
+      <label class="visually-hidden" for="prompt">Enter a prompt to classify</label>
+      <textarea id="prompt" name="prompt" rows="4" spellcheck="false"
+        placeholder="Paste or type any prompt — a question, a bug report, a translation request…"></textarea>
+
+      <div class="console-foot">
+        <p class="count"><span id="count">0</span> / 8000 characters</p>
+        <button type="submit" id="submit" class="primary">
+          <span class="btn-label">Classify prompt</span>
+        </button>
+      </div>
+      <p class="field-error" id="form-error" role="alert" hidden></p>
+    </form>
+
+    <div class="examples">
+      <p class="eyebrow small" id="ex-heading">Try one</p>
+      <div class="chips" role="group" aria-labelledby="ex-heading">
+        <button type="button" class="chip" data-fill="What is the capital of Australia?">Factual question</button>
+        <button type="button" class="chip" data-fill="Translate this sentence into French: The meeting has been moved to Thursday morning.">Translation</button>
+        <button type="button" class="chip" data-fill="My Flask app returns a 500 error only when two users upload a file at the same time. The traceback points at a shared global dict. How do I fix this?">Debugging</button>
+        <button type="button" class="chip" data-fill="A train leaves the station at 14:20 travelling at 90 km/h. A second train leaves the same station 40 minutes later at 120 km/h on the same track. At what time does the second train catch the first?">Word problem</button>
+        <button type="button" class="chip" data-fill="Design a multi-region event ingestion system that accepts 200k events per second, guarantees at-least-once delivery, and keeps cross-region failover under 30 seconds. Discuss the consistency trade-offs.">System design</button>
+        <button type="button" class="chip" data-fill="Summarise the following article in two sentences.
+
+The city council voted on Tuesday to approve a revised transit plan after nearly two years of consultation, ending a dispute that had divided neighbourhood associations along the eastern corridor. The plan commits 340 million to a new rapid bus network, converting four arterial roads to dedicated lanes and rebuilding eleven intersections. Council members voted nine to four in favour, with the dissenting members arguing that the projected ridership figures rested on population growth estimates that the regional planning office had already revised downward twice. The transit authority&#x27;s director told the chamber that construction would begin in the spring and that the first two corridors would open to passengers within thirty months. Local business owners along the affected streets have raised repeated concerns about loss of kerbside parking during construction, and the approved plan sets aside 12 million for a compensation fund, though the eligibility criteria have not yet been written. Residents&#x27; groups in the eastern neighbourhoods welcomed the decision, pointing to bus journey times that have lengthened by almost a fifth over the past decade as car traffic increased. The council also agreed to commission an independent review of the ridership model, to report before the second phase of funding is released. Critics noted that the review will not have the power to halt construction already underway, and that the phasing effectively guarantees the first two corridors regardless of what the review concludes. The mayor described the vote as the most consequential infrastructure decision of the current term.">Summarization</button>
+        <button type="button" class="chip" data-fill="Write a short poem about a lighthouse keeper who has started talking to the fog.">Creative</button>
+      </div>
+      <p class="fineprint">Examples fill the box — nothing is classified until you press the button.</p>
+    </div>
+  </section>
+
+  <!-- ===================== PIPELINE ===================== -->
+  <section class="pipeline" id="pipeline" aria-hidden="true" data-state="idle">
+    <svg viewBox="0 0 900 260" preserveAspectRatio="xMidYMid meet" role="presentation" focusable="false">
+      <defs>
+        <linearGradient id="feedGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="var(--line)"/>
+          <stop offset="100%" stop-color="var(--ink-2)"/>
+        </linearGradient>
+      </defs>
+
+      <!-- prompt node -->
+      <g class="node n-prompt">
+        <rect x="18" y="98" width="150" height="64" rx="6"/>
+        <text class="n-label" x="93" y="124">PROMPT</text>
+        <text class="n-sub" x="93" y="144">raw text</text>
+      </g>
+
+      <!-- feed line -->
+      <path class="wire w-feed" d="M168 130 H 322"/>
+
+      <!-- encoder -->
+      <g class="node n-encode">
+        <rect x="322" y="88" width="180" height="84" rx="6"/>
+        <text class="n-label" x="412" y="120">CLASSIFICATION</text>
+        <text class="n-label" x="412" y="138">LAYER</text>
+        <text class="n-sub" x="412" y="157">MiniLM · 384-d</text>
+      </g>
+
+      <!-- fan-out -->
+      <path class="wire w-t" d="M502 130 C 570 130, 580 42, 640 42"/>
+      <path class="wire w-c" d="M502 130 H 640"/>
+      <path class="wire w-d" d="M502 130 C 570 130, 580 218, 640 218"/>
+
+      <g class="node n-out out-t">
+        <rect x="640" y="14" width="242" height="56" rx="6"/>
+        <text class="o-dim"   x="656" y="38">TYPE</text>
+        <text class="o-label" x="656" y="58" id="svg-type">awaiting prompt</text>
+      </g>
+      <g class="node n-out out-c">
+        <rect x="640" y="102" width="242" height="56" rx="6"/>
+        <text class="o-dim"   x="656" y="126">COMPLEXITY</text>
+        <text class="o-label" x="656" y="146" id="svg-complexity">awaiting prompt</text>
+      </g>
+      <g class="node n-out out-d">
+        <rect x="640" y="190" width="242" height="56" rx="6"/>
+        <text class="o-dim"   x="656" y="214">DOMAIN</text>
+        <text class="o-label" x="656" y="234" id="svg-domain">awaiting prompt</text>
+      </g>
+    </svg>
+
+    <p class="stage" id="stage" role="status" aria-live="polite"></p>
+  </section>
+
+  <!-- ===================== RESULTS ===================== -->
+  <section class="results" id="results" hidden aria-labelledby="results-heading">
+    <h2 id="results-heading" class="eyebrow">Result</h2>
+
+    <blockquote class="echo" id="echo"></blockquote>
+
+    <div class="rows" id="rows"></div>
+
+    <div class="results-foot">
+      <dl class="meta" id="meta"></dl>
+      <button type="button" class="ghost" id="again">Classify another prompt</button>
+    </div>
+  </section>
+
+  <section class="error-panel" id="error-panel" hidden role="alert">
+    <h2 class="eyebrow">Not classified</h2>
+    <p id="error-text"></p>
+    <button type="button" class="ghost" id="error-dismiss">Back to the prompt</button>
+  </section>
+
+  <footer class="colophon">
+    <p>
+      Predictions on this page are produced live by the trained BudgetMind
+      <strong>v3.3</strong> classifiers — <code>type</code>, <code>complexity</code> and
+      <code>domain</code> — over <code>all-MiniLM-L6-v2</code> embeddings. Nothing here is
+      hardcoded, cached or simulated.
+    </p>
+  </footer>
+
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
