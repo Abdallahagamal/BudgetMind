@@ -1,0 +1,49 @@
+{
+  "model": "ensemble: LogisticRegression(embedding + difficulty features) + HistGradientBoosting(PCA32 + difficulty features), temperature-scaled",
+  "n_train": 2000,
+  "n_test": 288,
+  "test": {
+    "macro_f1": 0.6252907683738154,
+    "accuracy": 0.6527777777777778,
+    "balanced_accuracy": 0.6424093491579684,
+    "ece_raw": 0.10349140409306831,
+    "ece_calibrated": 0.073054047290162,
+    "per_class_f1": {
+      "Low": 0.7421875,
+      "Medium": 0.6017699115044248,
+      "High": 0.5319148936170213
+    }
+  },
+  "abstain": {
+    "1.0": {
+      "tau": 0.0,
+      "test_coverage": 1.0,
+      "accuracy_when_answered": 0.6527777777777778,
+      "macro_f1_when_answered": 0.6252907683738154
+    },
+    "0.8": {
+      "tau": 0.46749180264491014,
+      "test_coverage": 0.8541666666666666,
+      "accuracy_when_answered": 0.6788617886178862,
+      "macro_f1_when_answered": 0.6524122853236777
+    },
+    "0.7": {
+      "tau": 0.49774496278019953,
+      "test_coverage": 0.7569444444444444,
+      "accuracy_when_answered": 0.6972477064220184,
+      "macro_f1_when_answered": 0.6716553144876644
+    },
+    "0.6": {
+      "tau": 0.5291299421678831,
+      "test_coverage": 0.6770833333333334,
+      "accuracy_when_answered": 0.7128205128205128,
+      "macro_f1_when_answered": 0.6868987578980373
+    },
+    "0.5": {
+      "tau": 0.5591109779263395,
+      "test_coverage": 0.5659722222222222,
+      "accuracy_when_answered": 0.7423312883435583,
+      "macro_f1_when_answered": 0.7210869675489023
+    }
+  }
+}

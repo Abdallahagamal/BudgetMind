@@ -1,0 +1,270 @@
+{
+ "train_size_2000_to_2500": {
+  "pass": true,
+  "detail": "2000 rows"
+ },
+ "every_type_present_and_equal": {
+  "pass": true,
+  "detail": {
+   "Factual Q&A": 250,
+   "Summarization": 250,
+   "Creative & Open-Ended Generation": 250,
+   "Mathematical Reasoning": 250,
+   "Architecture & System Design": 250,
+   "Coding & Debugging": 250,
+   "Analytical/Logical Reasoning": 250,
+   "Translation": 250
+  }
+ },
+ "labels_valid": {
+  "pass": true,
+  "detail": ""
+ },
+ "complexity_distribution": {
+  "High": 600,
+  "Medium": 733,
+  "Low": 667
+ },
+ "domain_distribution": {
+  "General Knowledge/Cross-Domain": 501,
+  "Language & Communication": 500,
+  "Mathematics & Quantitative": 496,
+  "Software Engineering & Technology": 503
+ },
+ "complexity_levels_all_present": {
+  "pass": true,
+  "detail": {
+   "High": 600,
+   "Medium": 733,
+   "Low": 667
+  }
+ },
+ "complexity_max_gap": {
+  "pass": false,
+  "detail": "gap=133"
+ },
+ "domain_all_present": {
+  "pass": true,
+  "detail": {
+   "General Knowledge/Cross-Domain": 501,
+   "Language & Communication": 500,
+   "Mathematics & Quantitative": 496,
+   "Software Engineering & Technology": 503
+  }
+ },
+ "domain_max_gap_le_2pct": {
+  "pass": true,
+  "detail": "gap=7"
+ },
+ "complexity_score_matches_label": {
+  "pass": true,
+  "detail": ""
+ },
+ "test_types_equal": {
+  "pass": true,
+  "detail": {
+   "Mathematical Reasoning": 36,
+   "Analytical/Logical Reasoning": 36,
+   "Architecture & System Design": 36,
+   "Factual Q&A": 36,
+   "Coding & Debugging": 36,
+   "Summarization": 36,
+   "Creative & Open-Ended Generation": 36,
+   "Translation": 36
+  }
+ },
+ "schema_exact": {
+  "pass": true,
+  "detail": ""
+ },
+ "no_source_keys_in_dataset_files": {
+  "pass": true,
+  "detail": ""
+ },
+ "task_ids_opaque": {
+  "pass": true,
+  "detail": ""
+ },
+ "training_code_has_no_source_or_provenance_refs": {
+  "pass": true,
+  "detail": "[]"
+ },
+ "train_sources_per_label": {
+  "Factual Q&A": {
+   "musique_hard": 50,
+   "simpleqa": 11,
+   "hotpotqa": 16,
+   "frames": 94,
+   "triviaqa": 19,
+   "nq_open": 14,
+   "truthfulqa": 20,
+   "popqa": 23,
+   "stackmath_factual": 2,
+   "dolly_openqa": 1
+  },
+  "Summarization": {
+   "wildchat_summ": 59,
+   "arxiv_math_abstracts": 100,
+   "pubmedqa_abstracts": 6,
+   "scitldr": 43,
+   "bbc_news_summary": 19,
+   "cnn_dailymail": 18,
+   "dolly_summ": 5
+  },
+  "Creative & Open-Ended Generation": {
+   "wildchat_creative": 73,
+   "dolly_creative": 20,
+   "writingprompts": 56,
+   "hh_rlhf_creative": 48,
+   "oasst_creative": 53
+  },
+  "Mathematical Reasoning": {
+   "math": 100,
+   "gsm8k": 20,
+   "svamp": 52,
+   "wildchat_math": 64,
+   "aqua_rat": 10,
+   "oasst_math": 4
+  },
+  "Architecture & System Design": {
+   "stackexchange_arch": 175,
+   "software_architecture_ajibawa": 45,
+   "wildchat_arch": 18,
+   "ai_system_design_instruct": 12
+  },
+  "Coding & Debugging": {
+   "spider": 14,
+   "code_contests": 100,
+   "wildchat_code": 96,
+   "oasst_code": 35,
+   "ds1000": 2,
+   "conala": 2,
+   "mbpp": 1
+  },
+  "Analytical/Logical Reasoning": {
+   "stackmath_analytical": 78,
+   "commonsenseqa": 33,
+   "ruletaker": 63,
+   "mmlu": 15,
+   "zebra_en": 43,
+   "strategyqa": 15,
+   "mmlu_logic_stats": 3
+  },
+  "Translation": {
+   "tatoeba": 65,
+   "wildchat_translate": 84,
+   "opus_infopankki": 66,
+   "wmt24pp": 31,
+   "oasst_translate": 4
+  }
+ },
+ "every_label_has_at_least_5_train_sources": {
+  "pass": false,
+  "detail": {
+   "Factual Q&A": 10,
+   "Summarization": 7,
+   "Creative & Open-Ended Generation": 5,
+   "Mathematical Reasoning": 6,
+   "Architecture & System Design": 4,
+   "Coding & Debugging": 7,
+   "Analytical/Logical Reasoning": 7,
+   "Translation": 5
+  }
+ },
+ "max_source_share_per_label": {
+  "Factual Q&A": 0.376,
+  "Summarization": 0.4,
+  "Creative & Open-Ended Generation": 0.292,
+  "Mathematical Reasoning": 0.4,
+  "Architecture & System Design": 0.7,
+  "Coding & Debugging": 0.4,
+  "Analytical/Logical Reasoning": 0.312,
+  "Translation": 0.336
+ },
+ "max_source_share_le_40pct": {
+  "pass": false,
+  "detail": {
+   "Factual Q&A": 0.376,
+   "Summarization": 0.4,
+   "Creative & Open-Ended Generation": 0.292,
+   "Mathematical Reasoning": 0.4,
+   "Architecture & System Design": 0.7,
+   "Coding & Debugging": 0.4,
+   "Analytical/Logical Reasoning": 0.312,
+   "Translation": 0.336
+  }
+ },
+ "test_sources_disjoint_from_train_sources": {
+  "pass": true,
+  "detail": "set()"
+ },
+ "test_datasets_disjoint_from_train_datasets": {
+  "pass": true,
+  "detail": "set()"
+ },
+ "every_label_has_2_or_3_test_sources": {
+  "pass": true,
+  "detail": {
+   "Factual Q&A": 2,
+   "Translation": 2,
+   "Summarization": 2,
+   "Coding & Debugging": 3,
+   "Mathematical Reasoning": 2,
+   "Analytical/Logical Reasoning": 2,
+   "Architecture & System Design": 2,
+   "Creative & Open-Ended Generation": 2
+  }
+ },
+ "no_exact_duplicates_in_train": {
+  "pass": true,
+  "detail": "0"
+ },
+ "no_near_duplicates_in_train": {
+  "pass": true,
+  "detail": "0"
+ },
+ "no_exact_train_test_leakage": {
+  "pass": true,
+  "detail": "0"
+ },
+ "no_near_train_test_leakage": {
+  "pass": true,
+  "detail": "0"
+ },
+ "no_empty_or_malformed": {
+  "pass": true,
+  "detail": ""
+ },
+ "no_email_key_password_patterns": {
+  "pass": true,
+  "detail": ""
+ },
+ "no_conflicting_labels": {
+  "pass": true,
+  "detail": ""
+ },
+ "all_used_sources_have_recorded_license": {
+  "pass": true,
+  "detail": "[]"
+ },
+ "origin_counts_train": {
+  "real-curated": 699,
+  "real-native": 819,
+  "real-wrapped": 425,
+  "synthetic-origin": 57
+ },
+ "real_vs_synthetic_train": {
+  "synthetic_origin": 57,
+  "real_total": 1943
+ },
+ "test_rows_per_type": {
+  "Mathematical Reasoning": 36,
+  "Analytical/Logical Reasoning": 36,
+  "Architecture & System Design": 36,
+  "Factual Q&A": 36,
+  "Coding & Debugging": 36,
+  "Summarization": 36,
+  "Creative & Open-Ended Generation": 36,
+  "Translation": 36
+ }
+}

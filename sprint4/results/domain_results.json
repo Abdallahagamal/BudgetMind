@@ -1,0 +1,1291 @@
+{
+  "dimension": "domain",
+  "taxonomy_version": "1.0",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "n_train": 1800,
+  "n_validation": 200,
+  "n_test": 288,
+  "labels": [
+    "General Knowledge/Cross-Domain",
+    "Language & Communication",
+    "Mathematics & Quantitative",
+    "Software Engineering & Technology"
+  ],
+  "majority_baseline": {
+    "accuracy": 0.25,
+    "macro_f1": 0.1
+  },
+  "candidates": {
+    "LogisticRegression": {
+      "random_protocol": {
+        "validation_macro_f1": 0.9354543282943611,
+        "test_accuracy": 0.8298611111111112,
+        "test_macro_precision": 0.8111274509803922,
+        "test_macro_recall": 0.8434920634920635,
+        "test_macro_f1": 0.8206609195402298,
+        "test_ece": 0.09862489080551512,
+        "inference_ms_for_test_set": 0.41829992551356554,
+        "per_class": [
+          {
+            "label": "General Knowledge/Cross-Domain",
+            "precision": 0.8666666666666667,
+            "recall": 0.7428571428571429,
+            "f1": 0.8,
+            "support": 105
+          },
+          {
+            "label": "Language & Communication",
+            "precision": 0.8533333333333334,
+            "recall": 0.8533333333333334,
+            "f1": 0.8533333333333334,
+            "support": 75
+          },
+          {
+            "label": "Mathematics & Quantitative",
+            "precision": 0.6078431372549019,
+            "recall": 0.8611111111111112,
+            "f1": 0.7126436781609196,
+            "support": 36
+          },
+          {
+            "label": "Software Engineering & Technology",
+            "precision": 0.9166666666666666,
+            "recall": 0.9166666666666666,
+            "f1": 0.9166666666666666,
+            "support": 72
+          }
+        ],
+        "confusion_matrix": [
+          [
+            78,
+            11,
+            14,
+            2
+          ],
+          [
+            8,
+            64,
+            2,
+            1
+          ],
+          [
+            2,
+            0,
+            31,
+            3
+          ],
+          [
+            2,
+            0,
+            4,
+            66
+          ]
+        ],
+        "errors": [
+          {
+            "task_id": "S4X-00006",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Software Engineering & Technology",
+            "confidence": 0.46320665974334224,
+            "margin": 0.10560413183557732
+          },
+          {
+            "task_id": "S4X-00007",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.5881654882240225,
+            "margin": 0.2555780819318969
+          },
+          {
+            "task_id": "S4X-00026",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.5255410722633954,
+            "margin": 0.23387635690029818
+          },
+          {
+            "task_id": "S4X-00033",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.7920072915455643,
+            "margin": 0.6686909548598264
+          },
+          {
+            "task_id": "S4X-00040",
+            "true": "Mathematics & Quantitative",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.5171587896575877,
+            "margin": 0.25391913858828297
+          },
+          {
+            "task_id": "S4X-00043",
+            "true": "Software Engineering & Technology",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.6191656801477634,
+            "margin": 0.2883100492644992
+          },
+          {
+            "task_id": "S4X-00051",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.6248775653947661,
+            "margin": 0.33305330566087554
+          },
+          {
+            "task_id": "S4X-00056",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.7304621157306103,
+            "margin": 0.550205398358965
+          },
+          {
+            "task_id": "S4X-00057",
+            "true": "Mathematics & Quantitative",
+            "predicted": "Software Engineering & Technology",
+            "confidence": 0.7529245112920521,
+            "margin": 0.5570394778125919
+          },
+          {
+            "task_id": "S4X-00059",
+            "true": "Software Engineering & Technology",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.7825831572113869,
+            "margin": 0.6189233222370042
+          },
+          {
+            "task_id": "S4X-00081",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.5215739114647945,
+            "margin": 0.15591409316621818
+          },
+          {
+            "task_id": "S4X-00092",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.5273117501636732,
+            "margin": 0.23002852703840976
+          },
+          {
+            "task_id": "S4X-00097",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.4962513906143036,
+            "margin": 0.14634800727616404
+          },
+          {
+            "task_id": "S4X-00098",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.48999060032338887,
+            "margin": 0.19194096465134425
+          },
+          {
+            "task_id": "S4X-00099",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.4895337339264814,
+            "margin": 0.027123982888811904
+          },
+          {
+            "task_id": "S4X-00103",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.4933480282783239,
+            "margin": 0.2397582975077221
+          },
+          {
+            "task_id": "S4X-00105",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.6134977667205045,
+            "margin": 0.308523724431038
+          },
+          {
+            "task_id": "S4X-00108",
+            "true": "Mathematics & Quantitative",
+            "predicted": "Software Engineering & Technology",
+            "confidence": 0.892832352922407,
+            "margin": 0.814874869126479
+          },
+          {
+            "task_id": "S4X-00119",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.5481887836873378,
+            "margin": 0.28085977189089484
+          },
+          {
+            "task_id": "S4X-00125",
+            "true": "Language & Communication",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.6469287121763777,
+            "margin": 0.3643544936577755
+          },
+          {
+            "task_id": "S4X-00131",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.5663794649543377,
+            "margin": 0.3050805784674269
+          },
+          {
+            "task_id": "S4X-00132",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.48428040726809757,
+            "margin": 0.09198859261622722
+          },
+          {
+            "task_id": "S4X-00138",
+            "true": "Software Engineering & Technology",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.2831589265834655,
+            "margin": 0.0030600039765752984
+          },
+          {
+            "task_id": "S4X-00161",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.8476828666697466,
+            "margin": 0.7503833826142998
+          },
+          {
+            "task_id": "S4X-00165",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.43225889825624025,
+            "margin": 0.15088173320555176
+          },
+          {
+            "task_id": "S4X-00166",
+            "true": "Language & Communication",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.5418348008023737,
+            "margin": 0.2651947340223589
+          },
+          {
+            "task_id": "S4X-00169",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.6021946508291736,
+            "margin": 0.3573880548097699
+          },
+          {
+            "task_id": "S4X-00170",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.7077769064523972,
+            "margin": 0.5705420981665749
+          },
+          {
+            "task_id": "S4X-00171",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Software Engineering & Technology",
+            "confidence": 0.4932421510747447,
+            "margin": 0.2241696017871428
+          },
+          {
+            "task_id": "S4X-00183",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.7690287872526603,
+            "margin": 0.58393265028162
+          },
+          {
+            "task_id": "S4X-00185",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.6971955666768087,
+            "margin": 0.4783133426517606
+          },
+          {
+            "task_id": "S4X-00187",
+            "true": "Software Engineering & Technology",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.44327656967256657,
+            "margin": 0.030425751255706845
+          },
+          {
+            "task_id": "S4X-00196",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.7448632674916698,
+            "margin": 0.6182262225189507
+          },
+          {
+            "task_id": "S4X-00203",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.46811066236542426,
+            "margin": 0.10476787697768408
+          },
+          {
+            "task_id": "S4X-00209",
+            "true": "Software Engineering & Technology",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.5451361343487067,
+            "margin": 0.18136921527069444
+          },
+          {
+            "task_id": "S4X-00222",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.5141833318923229,
+            "margin": 0.16300918010193793
+          },
+          {
+            "task_id": "S4X-00228",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.8371928108321639,
+            "margin": 0.7376059761066684
+          },
+          {
+            "task_id": "S4X-00232",
+            "true": "Mathematics & Quantitative",
+            "predicted": "Software Engineering & Technology",
+            "confidence": 0.4177023848547184,
+            "margin": 0.11229082931522294
+          },
+          {
+            "task_id": "S4X-00233",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.6005887100740402,
+            "margin": 0.3757130514480117
+          },
+          {
+            "task_id": "S4X-00258",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.7289910179006441,
+            "margin": 0.5445363801590571
+          },
+          {
+            "task_id": "S4X-00259",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.7456960365022232,
+            "margin": 0.6368521851683407
+          },
+          {
+            "task_id": "S4X-00261",
+            "true": "Language & Communication",
+            "predicted": "Software Engineering & Technology",
+            "confidence": 0.5442436498631343,
+            "margin": 0.15506767022776874
+          },
+          {
+            "task_id": "S4X-00265",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.46959098229705415,
+            "margin": 0.09377815681871116
+          },
+          {
+            "task_id": "S4X-00266",
+            "true": "Mathematics & Quantitative",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.4392813956991844,
+            "margin": 0.16436386707384643
+          },
+          {
+            "task_id": "S4X-00267",
+            "true": "Software Engineering & Technology",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.4829409279415132,
+            "margin": 0.09957692222166542
+          },
+          {
+            "task_id": "S4X-00273",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.7583472169269886,
+            "margin": 0.5777897929531851
+          },
+          {
+            "task_id": "S4X-00275",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.5088482106906469,
+            "margin": 0.12771841631534064
+          },
+          {
+            "task_id": "S4X-00281",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.7532628873285844,
+            "margin": 0.5750874121112439
+          },
+          {
+            "task_id": "S4X-00283",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.5601284088632682,
+            "margin": 0.3074021363340727
+          }
+        ]
+      }
+    },
+    "RandomForest": {
+      "random_protocol": {
+        "validation_macro_f1": 0.9354150527731827,
+        "test_accuracy": 0.7604166666666666,
+        "test_macro_precision": 0.7503581509910623,
+        "test_macro_recall": 0.7763095238095239,
+        "test_macro_f1": 0.7498160236635878,
+        "test_ece": 0.3340393518518518,
+        "inference_ms_for_test_set": 47.601900063455105,
+        "per_class": [
+          {
+            "label": "General Knowledge/Cross-Domain",
+            "precision": 0.8354430379746836,
+            "recall": 0.6285714285714286,
+            "f1": 0.717391304347826,
+            "support": 105
+          },
+          {
+            "label": "Language & Communication",
+            "precision": 0.7362637362637363,
+            "recall": 0.8933333333333333,
+            "f1": 0.8072289156626506,
+            "support": 75
+          },
+          {
+            "label": "Mathematics & Quantitative",
+            "precision": 0.509090909090909,
+            "recall": 0.7777777777777778,
+            "f1": 0.6153846153846154,
+            "support": 36
+          },
+          {
+            "label": "Software Engineering & Technology",
+            "precision": 0.9206349206349206,
+            "recall": 0.8055555555555556,
+            "f1": 0.8592592592592593,
+            "support": 72
+          }
+        ],
+        "confusion_matrix": [
+          [
+            66,
+            21,
+            17,
+            1
+          ],
+          [
+            4,
+            67,
+            3,
+            1
+          ],
+          [
+            5,
+            0,
+            28,
+            3
+          ],
+          [
+            4,
+            3,
+            7,
+            58
+          ]
+        ],
+        "errors": [
+          {
+            "task_id": "S4X-00006",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Software Engineering & Technology",
+            "confidence": 0.36333333333333334,
+            "margin": 0.11333333333333334
+          },
+          {
+            "task_id": "S4X-00011",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.3,
+            "margin": 0.013333333333333308
+          },
+          {
+            "task_id": "S4X-00017",
+            "true": "Language & Communication",
+            "predicted": "Software Engineering & Technology",
+            "confidence": 0.3,
+            "margin": 0.03666666666666668
+          },
+          {
+            "task_id": "S4X-00021",
+            "true": "Software Engineering & Technology",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.36,
+            "margin": 0.08666666666666667
+          },
+          {
+            "task_id": "S4X-00027",
+            "true": "Software Engineering & Technology",
+            "predicted": "Language & Communication",
+            "confidence": 0.2966666666666667,
+            "margin": 0.040000000000000036
+          },
+          {
+            "task_id": "S4X-00033",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.4666666666666667,
+            "margin": 0.24666666666666667
+          },
+          {
+            "task_id": "S4X-00039",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.29333333333333333,
+            "margin": 0.013333333333333308
+          },
+          {
+            "task_id": "S4X-00040",
+            "true": "Mathematics & Quantitative",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.4166666666666667,
+            "margin": 0.17333333333333334
+          },
+          {
+            "task_id": "S4X-00041",
+            "true": "Mathematics & Quantitative",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.36666666666666664,
+            "margin": 0.06666666666666665
+          },
+          {
+            "task_id": "S4X-00042",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.2866666666666667,
+            "margin": 0.013333333333333364
+          },
+          {
+            "task_id": "S4X-00043",
+            "true": "Software Engineering & Technology",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.41,
+            "margin": 0.08999999999999997
+          },
+          {
+            "task_id": "S4X-00051",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.4033333333333333,
+            "margin": 0.09666666666666668
+          },
+          {
+            "task_id": "S4X-00055",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.3433333333333333,
+            "margin": 0.06
+          },
+          {
+            "task_id": "S4X-00056",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.37,
+            "margin": 0.09333333333333332
+          },
+          {
+            "task_id": "S4X-00057",
+            "true": "Mathematics & Quantitative",
+            "predicted": "Software Engineering & Technology",
+            "confidence": 0.4633333333333333,
+            "margin": 0.18666666666666665
+          },
+          {
+            "task_id": "S4X-00059",
+            "true": "Software Engineering & Technology",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.4666666666666667,
+            "margin": 0.26
+          },
+          {
+            "task_id": "S4X-00081",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.45,
+            "margin": 0.16000000000000003
+          },
+          {
+            "task_id": "S4X-00085",
+            "true": "Software Engineering & Technology",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.28,
+            "margin": 0.010000000000000009
+          },
+          {
+            "task_id": "S4X-00092",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.4033333333333333,
+            "margin": 0.15999999999999998
+          },
+          {
+            "task_id": "S4X-00097",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.3433333333333333,
+            "margin": 0.023333333333333317
+          },
+          {
+            "task_id": "S4X-00098",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.32666666666666666,
+            "margin": 0.03666666666666668
+          },
+          {
+            "task_id": "S4X-00103",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.37,
+            "margin": 0.08000000000000002
+          },
+          {
+            "task_id": "S4X-00105",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.44333333333333336,
+            "margin": 0.22333333333333336
+          },
+          {
+            "task_id": "S4X-00108",
+            "true": "Mathematics & Quantitative",
+            "predicted": "Software Engineering & Technology",
+            "confidence": 0.43666666666666665,
+            "margin": 0.19666666666666666
+          },
+          {
+            "task_id": "S4X-00109",
+            "true": "Software Engineering & Technology",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.32,
+            "margin": 0.08000000000000002
+          },
+          {
+            "task_id": "S4X-00119",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.36,
+            "margin": 0.07999999999999996
+          },
+          {
+            "task_id": "S4X-00125",
+            "true": "Language & Communication",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.4,
+            "margin": 0.07333333333333336
+          },
+          {
+            "task_id": "S4X-00131",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.41333333333333333,
+            "margin": 0.21333333333333332
+          },
+          {
+            "task_id": "S4X-00132",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.38333333333333336,
+            "margin": 0.10666666666666669
+          },
+          {
+            "task_id": "S4X-00134",
+            "true": "Mathematics & Quantitative",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.3333333333333333,
+            "margin": 0.010000000000000009
+          },
+          {
+            "task_id": "S4X-00136",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.4033333333333333,
+            "margin": 0.053333333333333344
+          },
+          {
+            "task_id": "S4X-00137",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.31666666666666665,
+            "margin": 0.046666666666666634
+          },
+          {
+            "task_id": "S4X-00138",
+            "true": "Software Engineering & Technology",
+            "predicted": "Language & Communication",
+            "confidence": 0.2966666666666667,
+            "margin": 0.023333333333333373
+          },
+          {
+            "task_id": "S4X-00143",
+            "true": "Software Engineering & Technology",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.39,
+            "margin": 0.040000000000000036
+          },
+          {
+            "task_id": "S4X-00147",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.4266666666666667,
+            "margin": 0.15666666666666668
+          },
+          {
+            "task_id": "S4X-00156",
+            "true": "Software Engineering & Technology",
+            "predicted": "Language & Communication",
+            "confidence": 0.3466666666666667,
+            "margin": 0.07333333333333336
+          },
+          {
+            "task_id": "S4X-00161",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.37333333333333335,
+            "margin": 0.06333333333333335
+          },
+          {
+            "task_id": "S4X-00165",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.32,
+            "margin": 0.006666666666666654
+          },
+          {
+            "task_id": "S4X-00166",
+            "true": "Language & Communication",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.38333333333333336,
+            "margin": 0.1366666666666667
+          },
+          {
+            "task_id": "S4X-00170",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.4,
+            "margin": 0.11000000000000004
+          },
+          {
+            "task_id": "S4X-00171",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.2966666666666667,
+            "margin": 0.043333333333333335
+          },
+          {
+            "task_id": "S4X-00183",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.49666666666666665,
+            "margin": 0.23333333333333334
+          },
+          {
+            "task_id": "S4X-00184",
+            "true": "Software Engineering & Technology",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.27666666666666667,
+            "margin": 0.033333333333333326
+          },
+          {
+            "task_id": "S4X-00185",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.37333333333333335,
+            "margin": 0.03666666666666668
+          },
+          {
+            "task_id": "S4X-00190",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.35,
+            "margin": 0.07666666666666666
+          },
+          {
+            "task_id": "S4X-00193",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.33666666666666667,
+            "margin": 0.010000000000000009
+          },
+          {
+            "task_id": "S4X-00196",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.4,
+            "margin": 0.16333333333333336
+          },
+          {
+            "task_id": "S4X-00199",
+            "true": "Mathematics & Quantitative",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.32666666666666666,
+            "margin": 0.020000000000000018
+          },
+          {
+            "task_id": "S4X-00203",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.35333333333333333,
+            "margin": 0.10666666666666666
+          },
+          {
+            "task_id": "S4X-00207",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.3233333333333333,
+            "margin": 0.009999999999999953
+          },
+          {
+            "task_id": "S4X-00209",
+            "true": "Software Engineering & Technology",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.4066666666666667,
+            "margin": 0.12
+          },
+          {
+            "task_id": "S4X-00211",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.26666666666666666,
+            "margin": 0.003333333333333355
+          },
+          {
+            "task_id": "S4X-00218",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.33,
+            "margin": 0.023333333333333373
+          },
+          {
+            "task_id": "S4X-00222",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.38333333333333336,
+            "margin": 0.06666666666666671
+          },
+          {
+            "task_id": "S4X-00228",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.45666666666666667,
+            "margin": 0.2033333333333333
+          },
+          {
+            "task_id": "S4X-00232",
+            "true": "Mathematics & Quantitative",
+            "predicted": "Software Engineering & Technology",
+            "confidence": 0.36666666666666664,
+            "margin": 0.046666666666666634
+          },
+          {
+            "task_id": "S4X-00233",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.37333333333333335,
+            "margin": 0.06
+          },
+          {
+            "task_id": "S4X-00235",
+            "true": "Language & Communication",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.3,
+            "margin": 0.013333333333333308
+          },
+          {
+            "task_id": "S4X-00241",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.36666666666666664,
+            "margin": 0.05333333333333329
+          },
+          {
+            "task_id": "S4X-00246",
+            "true": "Software Engineering & Technology",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.2966666666666667,
+            "margin": 0.020000000000000018
+          },
+          {
+            "task_id": "S4X-00249",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.34,
+            "margin": 0.01666666666666672
+          },
+          {
+            "task_id": "S4X-00258",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.31666666666666665,
+            "margin": 0.0033333333333332993
+          },
+          {
+            "task_id": "S4X-00259",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.3933333333333333,
+            "margin": 0.10333333333333333
+          },
+          {
+            "task_id": "S4X-00267",
+            "true": "Software Engineering & Technology",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.32,
+            "margin": 0.03666666666666668
+          },
+          {
+            "task_id": "S4X-00273",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.46,
+            "margin": 0.20333333333333337
+          },
+          {
+            "task_id": "S4X-00279",
+            "true": "Mathematics & Quantitative",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.3233333333333333,
+            "margin": 0.013333333333333308
+          },
+          {
+            "task_id": "S4X-00281",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.35333333333333333,
+            "margin": 0.0733333333333333
+          },
+          {
+            "task_id": "S4X-00283",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.31,
+            "margin": 0.010000000000000009
+          },
+          {
+            "task_id": "S4X-00285",
+            "true": "Software Engineering & Technology",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.3566666666666667,
+            "margin": 0.10000000000000003
+          }
+        ]
+      }
+    },
+    "SVM": {
+      "random_protocol": {
+        "validation_macro_f1": 0.9552086903921766,
+        "test_accuracy": 0.8819444444444444,
+        "test_macro_precision": 0.8690461654747369,
+        "test_macro_recall": 0.8804960317460317,
+        "test_macro_f1": 0.8738181075844991,
+        "test_ece": 0.04872154368742168,
+        "inference_ms_for_test_set": 79.61260003503412,
+        "per_class": [
+          {
+            "label": "General Knowledge/Cross-Domain",
+            "precision": 0.8979591836734694,
+            "recall": 0.8380952380952381,
+            "f1": 0.8669950738916257,
+            "support": 105
+          },
+          {
+            "label": "Language & Communication",
+            "precision": 0.8518518518518519,
+            "recall": 0.92,
+            "f1": 0.8846153846153846,
+            "support": 75
+          },
+          {
+            "label": "Mathematics & Quantitative",
+            "precision": 0.7692307692307693,
+            "recall": 0.8333333333333334,
+            "f1": 0.8,
+            "support": 36
+          },
+          {
+            "label": "Software Engineering & Technology",
+            "precision": 0.9571428571428572,
+            "recall": 0.9305555555555556,
+            "f1": 0.9436619718309859,
+            "support": 72
+          }
+        ],
+        "confusion_matrix": [
+          [
+            88,
+            12,
+            5,
+            0
+          ],
+          [
+            6,
+            69,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            30,
+            3
+          ],
+          [
+            1,
+            0,
+            4,
+            67
+          ]
+        ],
+        "errors": [
+          {
+            "task_id": "S4X-00027",
+            "true": "Software Engineering & Technology",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.3550416272634306,
+            "margin": 0.03174661551649738
+          },
+          {
+            "task_id": "S4X-00033",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.9355774381056858,
+            "margin": 0.8728891585281995
+          },
+          {
+            "task_id": "S4X-00040",
+            "true": "Mathematics & Quantitative",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.6414748991839089,
+            "margin": 0.42200349294323136
+          },
+          {
+            "task_id": "S4X-00053",
+            "true": "Software Engineering & Technology",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.48475266561612085,
+            "margin": 0.01801297881665498
+          },
+          {
+            "task_id": "S4X-00056",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.8464521423775972,
+            "margin": 0.6999105815051551
+          },
+          {
+            "task_id": "S4X-00057",
+            "true": "Mathematics & Quantitative",
+            "predicted": "Software Engineering & Technology",
+            "confidence": 0.9343323380212278,
+            "margin": 0.8695081628177059
+          },
+          {
+            "task_id": "S4X-00059",
+            "true": "Software Engineering & Technology",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.7502522712533829,
+            "margin": 0.5066660283466946
+          },
+          {
+            "task_id": "S4X-00082",
+            "true": "Mathematics & Quantitative",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.6333632419094084,
+            "margin": 0.27112847573290927
+          },
+          {
+            "task_id": "S4X-00092",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.8552231009974988,
+            "margin": 0.7276575906323957
+          },
+          {
+            "task_id": "S4X-00099",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.5652901061307694,
+            "margin": 0.13189809887363935
+          },
+          {
+            "task_id": "S4X-00103",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.49963424887862534,
+            "margin": 0.029299076459839923
+          },
+          {
+            "task_id": "S4X-00108",
+            "true": "Mathematics & Quantitative",
+            "predicted": "Software Engineering & Technology",
+            "confidence": 0.9999982643273413,
+            "margin": 0.9999975527967133
+          },
+          {
+            "task_id": "S4X-00131",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.8612416179246535,
+            "margin": 0.7405094831792768
+          },
+          {
+            "task_id": "S4X-00136",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.5142325016624565,
+            "margin": 0.03136972577809061
+          },
+          {
+            "task_id": "S4X-00161",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.966279415387212,
+            "margin": 0.934502022606566
+          },
+          {
+            "task_id": "S4X-00169",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.7641167850356304,
+            "margin": 0.5348598097328321
+          },
+          {
+            "task_id": "S4X-00170",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.7022300899056613,
+            "margin": 0.5520792904204458
+          },
+          {
+            "task_id": "S4X-00171",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.4408614739311753,
+            "margin": 0.1689830800461508
+          },
+          {
+            "task_id": "S4X-00183",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.960394316050083,
+            "margin": 0.921319426937393
+          },
+          {
+            "task_id": "S4X-00185",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.9643472352416865,
+            "margin": 0.9308189753211871
+          },
+          {
+            "task_id": "S4X-00196",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.9285171052654277,
+            "margin": 0.890605250872818
+          },
+          {
+            "task_id": "S4X-00203",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.5837265679433945,
+            "margin": 0.21734066935388868
+          },
+          {
+            "task_id": "S4X-00209",
+            "true": "Software Engineering & Technology",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.7020595776178535,
+            "margin": 0.4283613673772216
+          },
+          {
+            "task_id": "S4X-00228",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.9770939095004831,
+            "margin": 0.9561788842029454
+          },
+          {
+            "task_id": "S4X-00232",
+            "true": "Mathematics & Quantitative",
+            "predicted": "Software Engineering & Technology",
+            "confidence": 0.45760702245790763,
+            "margin": 0.09123846093079468
+          },
+          {
+            "task_id": "S4X-00235",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.5548390195191726,
+            "margin": 0.2648429679289708
+          },
+          {
+            "task_id": "S4X-00251",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.5452399995284525,
+            "margin": 0.09567203899978804
+          },
+          {
+            "task_id": "S4X-00258",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.9301484971837065,
+            "margin": 0.8624102557799987
+          },
+          {
+            "task_id": "S4X-00259",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.755222594294642,
+            "margin": 0.5690897870641991
+          },
+          {
+            "task_id": "S4X-00273",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Language & Communication",
+            "confidence": 0.9431151024347179,
+            "margin": 0.887831242730779
+          },
+          {
+            "task_id": "S4X-00279",
+            "true": "Mathematics & Quantitative",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.5801592390541386,
+            "margin": 0.21681748298054226
+          },
+          {
+            "task_id": "S4X-00281",
+            "true": "Language & Communication",
+            "predicted": "General Knowledge/Cross-Domain",
+            "confidence": 0.9465810502752035,
+            "margin": 0.9138148620026303
+          },
+          {
+            "task_id": "S4X-00283",
+            "true": "General Knowledge/Cross-Domain",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.6790902225740167,
+            "margin": 0.40605938487414245
+          },
+          {
+            "task_id": "S4X-00285",
+            "true": "Software Engineering & Technology",
+            "predicted": "Mathematics & Quantitative",
+            "confidence": 0.5995874115842401,
+            "margin": 0.2819064365114764
+          }
+        ]
+      }
+    }
+  }
+}

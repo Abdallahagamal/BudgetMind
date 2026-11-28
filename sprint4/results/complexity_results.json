@@ -1,0 +1,3202 @@
+{
+  "dimension": "complexity",
+  "taxonomy_version": "1.0",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "n_train": 1800,
+  "n_validation": 200,
+  "n_test": 288,
+  "labels": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "majority_baseline": {
+    "accuracy": 0.4652777777777778,
+    "macro_f1": 0.21169036334913113
+  },
+  "candidates": {
+    "LogisticRegression": {
+      "random_protocol": {
+        "validation_macro_f1": 0.7516637060547825,
+        "test_accuracy": 0.4826388888888889,
+        "test_macro_precision": 0.46774565331928347,
+        "test_macro_recall": 0.5328710395131125,
+        "test_macro_f1": 0.469910701215049,
+        "test_ece": 0.1406463572296254,
+        "inference_ms_for_test_set": 1.0972999734804034,
+        "per_class": [
+          {
+            "label": "High",
+            "precision": 0.38461538461538464,
+            "recall": 0.6382978723404256,
+            "f1": 0.48,
+            "support": 47
+          },
+          {
+            "label": "Low",
+            "precision": 0.5342465753424658,
+            "recall": 0.7289719626168224,
+            "f1": 0.616600790513834,
+            "support": 107
+          },
+          {
+            "label": "Medium",
+            "precision": 0.484375,
+            "recall": 0.23134328358208955,
+            "f1": 0.31313131313131315,
+            "support": 134
+          }
+        ],
+        "confusion_matrix": [
+          [
+            30,
+            1,
+            16
+          ],
+          [
+            12,
+            78,
+            17
+          ],
+          [
+            36,
+            67,
+            31
+          ]
+        ],
+        "errors": [
+          {
+            "task_id": "S4X-00007",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5610871791734061,
+            "margin": 0.3014143887822038
+          },
+          {
+            "task_id": "S4X-00010",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.8055152967157474,
+            "margin": 0.640584047773582
+          },
+          {
+            "task_id": "S4X-00012",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.8679578813947186,
+            "margin": 0.7869304543848905
+          },
+          {
+            "task_id": "S4X-00015",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.643856933634084,
+            "margin": 0.44017811411691693
+          },
+          {
+            "task_id": "S4X-00017",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.5921948982143626,
+            "margin": 0.21888661391561304
+          },
+          {
+            "task_id": "S4X-00019",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4055015051558927,
+            "margin": 0.06586901465091433
+          },
+          {
+            "task_id": "S4X-00021",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.7091422239155505,
+            "margin": 0.5161014627034973
+          },
+          {
+            "task_id": "S4X-00023",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.8677073389046155,
+            "margin": 0.7885147745623915
+          },
+          {
+            "task_id": "S4X-00024",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5761102862417188,
+            "margin": 0.32626833021325596
+          },
+          {
+            "task_id": "S4X-00025",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.8025036609672443,
+            "margin": 0.6580064080019588
+          },
+          {
+            "task_id": "S4X-00027",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7132803049108051,
+            "margin": 0.5183245294913834
+          },
+          {
+            "task_id": "S4X-00028",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5928564440836297,
+            "margin": 0.3652531013613989
+          },
+          {
+            "task_id": "S4X-00029",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.6822444290590665,
+            "margin": 0.5093501772177402
+          },
+          {
+            "task_id": "S4X-00031",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7342277221469341,
+            "margin": 0.49360811827478274
+          },
+          {
+            "task_id": "S4X-00034",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5832184050082724,
+            "margin": 0.2713245919659349
+          },
+          {
+            "task_id": "S4X-00036",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5017931030542295,
+            "margin": 0.017824454271639645
+          },
+          {
+            "task_id": "S4X-00039",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.5719527675143926,
+            "margin": 0.29121730546873836
+          },
+          {
+            "task_id": "S4X-00041",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.563461758669266,
+            "margin": 0.31967454037021603
+          },
+          {
+            "task_id": "S4X-00042",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5423899221199808,
+            "margin": 0.15564610136765555
+          },
+          {
+            "task_id": "S4X-00043",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.6811624700433814,
+            "margin": 0.42920307243377254
+          },
+          {
+            "task_id": "S4X-00044",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4808567273225073,
+            "margin": 0.049582723607207724
+          },
+          {
+            "task_id": "S4X-00046",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.4415285376559304,
+            "margin": 0.021765607932981712
+          },
+          {
+            "task_id": "S4X-00047",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6355819556532364,
+            "margin": 0.3071178117818695
+          },
+          {
+            "task_id": "S4X-00050",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.5190543084061128,
+            "margin": 0.2776130768181985
+          },
+          {
+            "task_id": "S4X-00052",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.5028769995032739,
+            "margin": 0.0952202026497786
+          },
+          {
+            "task_id": "S4X-00053",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5344823872017884,
+            "margin": 0.25472314656764383
+          },
+          {
+            "task_id": "S4X-00054",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.7328634408849612,
+            "margin": 0.576108534754622
+          },
+          {
+            "task_id": "S4X-00055",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.4601266642657897,
+            "margin": 0.09329623686858285
+          },
+          {
+            "task_id": "S4X-00058",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5759718018555874,
+            "margin": 0.2869246852942985
+          },
+          {
+            "task_id": "S4X-00059",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.41214458500319495,
+            "margin": 0.08379065458587143
+          },
+          {
+            "task_id": "S4X-00061",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5877125313875662,
+            "margin": 0.19894921539631222
+          },
+          {
+            "task_id": "S4X-00063",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.43024960029163833,
+            "margin": 0.06985865710143652
+          },
+          {
+            "task_id": "S4X-00067",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6845398874936764,
+            "margin": 0.39715905169022625
+          },
+          {
+            "task_id": "S4X-00074",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6619854339553848,
+            "margin": 0.4436248547585522
+          },
+          {
+            "task_id": "S4X-00075",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.6426346408563238,
+            "margin": 0.4090598594530146
+          },
+          {
+            "task_id": "S4X-00077",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.45356775266577254,
+            "margin": 0.17290767784287436
+          },
+          {
+            "task_id": "S4X-00079",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5071394113703552,
+            "margin": 0.15024779962005724
+          },
+          {
+            "task_id": "S4X-00081",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.46694887128317913,
+            "margin": 0.1071317350501313
+          },
+          {
+            "task_id": "S4X-00082",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.4887286853277971,
+            "margin": 0.15243656903007308
+          },
+          {
+            "task_id": "S4X-00085",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.6136931601169664,
+            "margin": 0.2861015221348616
+          },
+          {
+            "task_id": "S4X-00087",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.6351261031139697,
+            "margin": 0.3179755696493345
+          },
+          {
+            "task_id": "S4X-00090",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.5211368250892322,
+            "margin": 0.06006346779077315
+          },
+          {
+            "task_id": "S4X-00092",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.68947948720546,
+            "margin": 0.4991349579112631
+          },
+          {
+            "task_id": "S4X-00095",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.5430939934576783,
+            "margin": 0.08934390709515588
+          },
+          {
+            "task_id": "S4X-00102",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.3673791163918425,
+            "margin": 0.04093120285254098
+          },
+          {
+            "task_id": "S4X-00103",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.6617521364522143,
+            "margin": 0.4117365161173099
+          },
+          {
+            "task_id": "S4X-00106",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.4864106376941411,
+            "margin": 0.11360746969103569
+          },
+          {
+            "task_id": "S4X-00107",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.9038139689010566,
+            "margin": 0.8494123350313486
+          },
+          {
+            "task_id": "S4X-00108",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.9223976167376922,
+            "margin": 0.8793127666980204
+          },
+          {
+            "task_id": "S4X-00109",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5559033850581596,
+            "margin": 0.26273184942821665
+          },
+          {
+            "task_id": "S4X-00110",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.48384619168006054,
+            "margin": 0.12819724313184772
+          },
+          {
+            "task_id": "S4X-00112",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5943434586079445,
+            "margin": 0.19547125691903067
+          },
+          {
+            "task_id": "S4X-00113",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.7351415159836846,
+            "margin": 0.5472857957266731
+          },
+          {
+            "task_id": "S4X-00117",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4937782154520701,
+            "margin": 0.03628748024571171
+          },
+          {
+            "task_id": "S4X-00120",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.47784590622934,
+            "margin": 0.09809045347871304
+          },
+          {
+            "task_id": "S4X-00121",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4899990888599688,
+            "margin": 0.03663845110188041
+          },
+          {
+            "task_id": "S4X-00122",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.7476712762646207,
+            "margin": 0.5533653352673735
+          },
+          {
+            "task_id": "S4X-00123",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.8772754955224774,
+            "margin": 0.8148886865094938
+          },
+          {
+            "task_id": "S4X-00125",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.4201196828553751,
+            "margin": 0.08883003630946057
+          },
+          {
+            "task_id": "S4X-00126",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.7931869589200246,
+            "margin": 0.6529221714580914
+          },
+          {
+            "task_id": "S4X-00128",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5637659330803647,
+            "margin": 0.21003594406550774
+          },
+          {
+            "task_id": "S4X-00129",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7457177779346293,
+            "margin": 0.529198721539313
+          },
+          {
+            "task_id": "S4X-00130",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7583437202206459,
+            "margin": 0.5287723056323181
+          },
+          {
+            "task_id": "S4X-00132",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.6237526714690744,
+            "margin": 0.3330909901973102
+          },
+          {
+            "task_id": "S4X-00133",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.510929237953554,
+            "margin": 0.07207001584136202
+          },
+          {
+            "task_id": "S4X-00134",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.5200378857960725,
+            "margin": 0.20668551753620018
+          },
+          {
+            "task_id": "S4X-00136",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.501381346648734,
+            "margin": 0.07113395899713304
+          },
+          {
+            "task_id": "S4X-00137",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.8125567462350205,
+            "margin": 0.6598366182785126
+          },
+          {
+            "task_id": "S4X-00138",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4236271298825389,
+            "margin": 0.04105087595408463
+          },
+          {
+            "task_id": "S4X-00139",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7780596435114451,
+            "margin": 0.5839155743986301
+          },
+          {
+            "task_id": "S4X-00140",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6479299782954403,
+            "margin": 0.34036627000518505
+          },
+          {
+            "task_id": "S4X-00143",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.8176827072951667,
+            "margin": 0.7064300610806244
+          },
+          {
+            "task_id": "S4X-00146",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5696239743174859,
+            "margin": 0.24105955251291827
+          },
+          {
+            "task_id": "S4X-00147",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5497764250841128,
+            "margin": 0.15948312989034935
+          },
+          {
+            "task_id": "S4X-00151",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.4724981390754298,
+            "margin": 0.09229650699452635
+          },
+          {
+            "task_id": "S4X-00152",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.45312745027874884,
+            "margin": 0.1527129830979601
+          },
+          {
+            "task_id": "S4X-00153",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.4655133485726955,
+            "margin": 0.0042643560394400315
+          },
+          {
+            "task_id": "S4X-00155",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7648307866914938,
+            "margin": 0.5452689633674739
+          },
+          {
+            "task_id": "S4X-00156",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5260962016126123,
+            "margin": 0.19331159107706514
+          },
+          {
+            "task_id": "S4X-00157",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5028800330306018,
+            "margin": 0.20463255064098773
+          },
+          {
+            "task_id": "S4X-00159",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5430748117921174,
+            "margin": 0.23111713164063136
+          },
+          {
+            "task_id": "S4X-00160",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5453486356217495,
+            "margin": 0.14009149133528798
+          },
+          {
+            "task_id": "S4X-00161",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5744662335923828,
+            "margin": 0.3213630184053645
+          },
+          {
+            "task_id": "S4X-00163",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4898177639392749,
+            "margin": 0.16044701681438994
+          },
+          {
+            "task_id": "S4X-00165",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.5455326726624994,
+            "margin": 0.15216827890492235
+          },
+          {
+            "task_id": "S4X-00166",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5837322502423327,
+            "margin": 0.324495719406224
+          },
+          {
+            "task_id": "S4X-00167",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7854926598610865,
+            "margin": 0.653330570683072
+          },
+          {
+            "task_id": "S4X-00168",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4652123084138221,
+            "margin": 0.05153380964170973
+          },
+          {
+            "task_id": "S4X-00170",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6465994193132723,
+            "margin": 0.33985551611758036
+          },
+          {
+            "task_id": "S4X-00171",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5934489356279634,
+            "margin": 0.2670616204482931
+          },
+          {
+            "task_id": "S4X-00172",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.361505016192147,
+            "margin": 0.03167691382047788
+          },
+          {
+            "task_id": "S4X-00174",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.4712509397623452,
+            "margin": 0.03314720252828329
+          },
+          {
+            "task_id": "S4X-00175",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4894232802155186,
+            "margin": 0.10731229947636922
+          },
+          {
+            "task_id": "S4X-00176",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.5233630567388596,
+            "margin": 0.15195792797743846
+          },
+          {
+            "task_id": "S4X-00177",
+            "true": "High",
+            "predicted": "Low",
+            "confidence": 0.4747918613985022,
+            "margin": 0.14579708699354044
+          },
+          {
+            "task_id": "S4X-00179",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5152075897079088,
+            "margin": 0.2510394390812447
+          },
+          {
+            "task_id": "S4X-00180",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5482751847485462,
+            "margin": 0.20012038483178657
+          },
+          {
+            "task_id": "S4X-00181",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.8646240933117618,
+            "margin": 0.7658260800398197
+          },
+          {
+            "task_id": "S4X-00183",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5112381004969524,
+            "margin": 0.04583593949011899
+          },
+          {
+            "task_id": "S4X-00186",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.6003615435217058,
+            "margin": 0.33288865019081365
+          },
+          {
+            "task_id": "S4X-00187",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5581372858770421,
+            "margin": 0.24084383672764054
+          },
+          {
+            "task_id": "S4X-00188",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.8402370197958472,
+            "margin": 0.6926209776659181
+          },
+          {
+            "task_id": "S4X-00189",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5261395142393586,
+            "margin": 0.2625453259219735
+          },
+          {
+            "task_id": "S4X-00190",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.5687453059468487,
+            "margin": 0.18804158054633252
+          },
+          {
+            "task_id": "S4X-00192",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7366282954750515,
+            "margin": 0.4865363124469098
+          },
+          {
+            "task_id": "S4X-00193",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.637272582996516,
+            "margin": 0.44560217818235115
+          },
+          {
+            "task_id": "S4X-00194",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.5141656211840248,
+            "margin": 0.06979490547293138
+          },
+          {
+            "task_id": "S4X-00198",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.9422004556505754,
+            "margin": 0.9020750245142608
+          },
+          {
+            "task_id": "S4X-00200",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.5896263570119182,
+            "margin": 0.26087313386179983
+          },
+          {
+            "task_id": "S4X-00201",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5786588455389368,
+            "margin": 0.18368966524813962
+          },
+          {
+            "task_id": "S4X-00202",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.695383966500948,
+            "margin": 0.4933010029721193
+          },
+          {
+            "task_id": "S4X-00203",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.4892720063539331,
+            "margin": 0.15455013194944478
+          },
+          {
+            "task_id": "S4X-00205",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.6352366163007346,
+            "margin": 0.420933103049847
+          },
+          {
+            "task_id": "S4X-00206",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.8000259552393004,
+            "margin": 0.6400477895187473
+          },
+          {
+            "task_id": "S4X-00207",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5141332760129945,
+            "margin": 0.08970444507896791
+          },
+          {
+            "task_id": "S4X-00209",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.49701615451468284,
+            "margin": 0.08971234207826828
+          },
+          {
+            "task_id": "S4X-00211",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.3720223942705112,
+            "margin": 0.009101021237764295
+          },
+          {
+            "task_id": "S4X-00212",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.42068278791748237,
+            "margin": 0.03872204740806984
+          },
+          {
+            "task_id": "S4X-00215",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.6511069849278831,
+            "margin": 0.4414223255834254
+          },
+          {
+            "task_id": "S4X-00216",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.5430916561272151,
+            "margin": 0.1356493741166676
+          },
+          {
+            "task_id": "S4X-00219",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.55521120414575,
+            "margin": 0.3096026951447972
+          },
+          {
+            "task_id": "S4X-00220",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.45035141158799935,
+            "margin": 0.12390348508428833
+          },
+          {
+            "task_id": "S4X-00221",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.46544489135839107,
+            "margin": 0.18812568786597272
+          },
+          {
+            "task_id": "S4X-00225",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5496486077753949,
+            "margin": 0.2882608944278662
+          },
+          {
+            "task_id": "S4X-00227",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5359960052225353,
+            "margin": 0.10144740632843702
+          },
+          {
+            "task_id": "S4X-00230",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.5315046617764672,
+            "margin": 0.1805352369279255
+          },
+          {
+            "task_id": "S4X-00234",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.44027652333873096,
+            "margin": 0.01359872444462945
+          },
+          {
+            "task_id": "S4X-00235",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.5064024867267904,
+            "margin": 0.16205008556729744
+          },
+          {
+            "task_id": "S4X-00239",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.6912538841398709,
+            "margin": 0.4314079388617469
+          },
+          {
+            "task_id": "S4X-00243",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.8084136219222504,
+            "margin": 0.6474655410328621
+          },
+          {
+            "task_id": "S4X-00250",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5830787785742141,
+            "margin": 0.24327674085164103
+          },
+          {
+            "task_id": "S4X-00251",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7206575379279686,
+            "margin": 0.4864283476034638
+          },
+          {
+            "task_id": "S4X-00253",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5368308305763468,
+            "margin": 0.09565022304421067
+          },
+          {
+            "task_id": "S4X-00256",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7394935838550001,
+            "margin": 0.59370759380174
+          },
+          {
+            "task_id": "S4X-00257",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.7627552474009508,
+            "margin": 0.6304047765086509
+          },
+          {
+            "task_id": "S4X-00261",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.8129300686845774,
+            "margin": 0.667852151504841
+          },
+          {
+            "task_id": "S4X-00263",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.555508526846581,
+            "margin": 0.1563687934063956
+          },
+          {
+            "task_id": "S4X-00264",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5849267570110589,
+            "margin": 0.2467943213980231
+          },
+          {
+            "task_id": "S4X-00267",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5720067378472122,
+            "margin": 0.24266926206825096
+          },
+          {
+            "task_id": "S4X-00268",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.8110011340452608,
+            "margin": 0.6855478167898718
+          },
+          {
+            "task_id": "S4X-00271",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.44637008249559856,
+            "margin": 0.08136959863135046
+          },
+          {
+            "task_id": "S4X-00272",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5848340835249399,
+            "margin": 0.271859266526274
+          },
+          {
+            "task_id": "S4X-00273",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.52882760628966,
+            "margin": 0.07852221479953359
+          },
+          {
+            "task_id": "S4X-00274",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.47739427572751597,
+            "margin": 0.18034365254209683
+          },
+          {
+            "task_id": "S4X-00277",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.6068456279544708,
+            "margin": 0.26358538284689015
+          },
+          {
+            "task_id": "S4X-00278",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.45474029435935404,
+            "margin": 0.17028482599594302
+          },
+          {
+            "task_id": "S4X-00280",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.9391618508203216,
+            "margin": 0.897466096385019
+          },
+          {
+            "task_id": "S4X-00284",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6799459097884751,
+            "margin": 0.42703435477426144
+          },
+          {
+            "task_id": "S4X-00285",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.7199253238013513,
+            "margin": 0.47088993689091074
+          }
+        ]
+      }
+    },
+    "RandomForest": {
+      "random_protocol": {
+        "validation_macro_f1": 0.6746545883606746,
+        "test_accuracy": 0.5,
+        "test_macro_precision": 0.4694350351168997,
+        "test_macro_recall": 0.5082610411850076,
+        "test_macro_f1": 0.46741249258411727,
+        "test_ece": 0.07907407407407407,
+        "inference_ms_for_test_set": 47.977900016121566,
+        "per_class": [
+          {
+            "label": "High",
+            "precision": 0.31343283582089554,
+            "recall": 0.44680851063829785,
+            "f1": 0.3684210526315789,
+            "support": 47
+          },
+          {
+            "label": "Low",
+            "precision": 0.5743243243243243,
+            "recall": 0.794392523364486,
+            "f1": 0.6666666666666666,
+            "support": 107
+          },
+          {
+            "label": "Medium",
+            "precision": 0.5205479452054794,
+            "recall": 0.2835820895522388,
+            "f1": 0.3671497584541063,
+            "support": 134
+          }
+        ],
+        "confusion_matrix": [
+          [
+            21,
+            2,
+            24
+          ],
+          [
+            11,
+            85,
+            11
+          ],
+          [
+            35,
+            61,
+            38
+          ]
+        ],
+        "errors": [
+          {
+            "task_id": "S4X-00004",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.39,
+            "margin": 0.06
+          },
+          {
+            "task_id": "S4X-00007",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.47,
+            "margin": 0.12666666666666665
+          },
+          {
+            "task_id": "S4X-00008",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.37,
+            "margin": 0.043333333333333335
+          },
+          {
+            "task_id": "S4X-00010",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.41333333333333333,
+            "margin": 0.06333333333333335
+          },
+          {
+            "task_id": "S4X-00012",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.4666666666666667,
+            "margin": 0.15000000000000002
+          },
+          {
+            "task_id": "S4X-00014",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.44333333333333336,
+            "margin": 0.11333333333333334
+          },
+          {
+            "task_id": "S4X-00015",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.37333333333333335,
+            "margin": 0.026666666666666672
+          },
+          {
+            "task_id": "S4X-00016",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.3933333333333333,
+            "margin": 0.036666666666666625
+          },
+          {
+            "task_id": "S4X-00017",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.44,
+            "margin": 0.15333333333333332
+          },
+          {
+            "task_id": "S4X-00019",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5,
+            "margin": 0.2033333333333333
+          },
+          {
+            "task_id": "S4X-00021",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.43,
+            "margin": 0.1333333333333333
+          },
+          {
+            "task_id": "S4X-00022",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4633333333333333,
+            "margin": 0.09666666666666668
+          },
+          {
+            "task_id": "S4X-00023",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.49,
+            "margin": 0.21999999999999997
+          },
+          {
+            "task_id": "S4X-00024",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.42333333333333334,
+            "margin": 0.12666666666666665
+          },
+          {
+            "task_id": "S4X-00025",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.46,
+            "margin": 0.12333333333333335
+          },
+          {
+            "task_id": "S4X-00027",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.34,
+            "margin": 0.003333333333333355
+          },
+          {
+            "task_id": "S4X-00028",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.41,
+            "margin": 0.07666666666666666
+          },
+          {
+            "task_id": "S4X-00029",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.47,
+            "margin": 0.18
+          },
+          {
+            "task_id": "S4X-00031",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.58,
+            "margin": 0.2933333333333333
+          },
+          {
+            "task_id": "S4X-00034",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.39666666666666667,
+            "margin": 0.053333333333333344
+          },
+          {
+            "task_id": "S4X-00039",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.38333333333333336,
+            "margin": 0.030000000000000027
+          },
+          {
+            "task_id": "S4X-00041",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.41333333333333333,
+            "margin": 0.11333333333333334
+          },
+          {
+            "task_id": "S4X-00043",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.43,
+            "margin": 0.09999999999999998
+          },
+          {
+            "task_id": "S4X-00044",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.37666666666666665,
+            "margin": 0.036666666666666625
+          },
+          {
+            "task_id": "S4X-00047",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.45,
+            "margin": 0.06
+          },
+          {
+            "task_id": "S4X-00048",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.47,
+            "margin": 0.12
+          },
+          {
+            "task_id": "S4X-00051",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4066666666666667,
+            "margin": 0.06
+          },
+          {
+            "task_id": "S4X-00053",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.3466666666666667,
+            "margin": 0.020000000000000018
+          },
+          {
+            "task_id": "S4X-00054",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5266666666666666,
+            "margin": 0.2866666666666666
+          },
+          {
+            "task_id": "S4X-00055",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.37333333333333335,
+            "margin": 0.0566666666666667
+          },
+          {
+            "task_id": "S4X-00058",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.44666666666666666,
+            "margin": 0.08333333333333331
+          },
+          {
+            "task_id": "S4X-00059",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.35,
+            "margin": 0.009999999999999953
+          },
+          {
+            "task_id": "S4X-00061",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5333333333333333,
+            "margin": 0.20666666666666667
+          },
+          {
+            "task_id": "S4X-00063",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.37,
+            "margin": 0.053333333333333344
+          },
+          {
+            "task_id": "S4X-00067",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.44666666666666666,
+            "margin": 0.04999999999999999
+          },
+          {
+            "task_id": "S4X-00068",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.44333333333333336,
+            "margin": 0.09333333333333338
+          },
+          {
+            "task_id": "S4X-00069",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.49,
+            "margin": 0.1433333333333333
+          },
+          {
+            "task_id": "S4X-00074",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.3566666666666667,
+            "margin": 0.010000000000000009
+          },
+          {
+            "task_id": "S4X-00075",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.4866666666666667,
+            "margin": 0.21000000000000002
+          },
+          {
+            "task_id": "S4X-00077",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.34,
+            "margin": 0.00666666666666671
+          },
+          {
+            "task_id": "S4X-00079",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.43666666666666665,
+            "margin": 0.10999999999999999
+          },
+          {
+            "task_id": "S4X-00081",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.38,
+            "margin": 0.0566666666666667
+          },
+          {
+            "task_id": "S4X-00082",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.38,
+            "margin": 0.03999999999999998
+          },
+          {
+            "task_id": "S4X-00083",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4066666666666667,
+            "margin": 0.06
+          },
+          {
+            "task_id": "S4X-00085",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.37,
+            "margin": 0.04666666666666669
+          },
+          {
+            "task_id": "S4X-00086",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.45666666666666667,
+            "margin": 0.14666666666666667
+          },
+          {
+            "task_id": "S4X-00087",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.56,
+            "margin": 0.32333333333333336
+          },
+          {
+            "task_id": "S4X-00092",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.44,
+            "margin": 0.14
+          },
+          {
+            "task_id": "S4X-00094",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.46,
+            "margin": 0.14666666666666667
+          },
+          {
+            "task_id": "S4X-00100",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.45666666666666667,
+            "margin": 0.12666666666666665
+          },
+          {
+            "task_id": "S4X-00102",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.38333333333333336,
+            "margin": 0.06333333333333335
+          },
+          {
+            "task_id": "S4X-00107",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5033333333333333,
+            "margin": 0.22333333333333327
+          },
+          {
+            "task_id": "S4X-00108",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.56,
+            "margin": 0.3066666666666667
+          },
+          {
+            "task_id": "S4X-00109",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.38,
+            "margin": 0.033333333333333326
+          },
+          {
+            "task_id": "S4X-00110",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.36666666666666664,
+            "margin": 0.0033333333333332993
+          },
+          {
+            "task_id": "S4X-00112",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5066666666666667,
+            "margin": 0.14666666666666672
+          },
+          {
+            "task_id": "S4X-00113",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.45,
+            "margin": 0.16666666666666669
+          },
+          {
+            "task_id": "S4X-00117",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5233333333333333,
+            "margin": 0.19666666666666666
+          },
+          {
+            "task_id": "S4X-00120",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.36333333333333334,
+            "margin": 0.020000000000000018
+          },
+          {
+            "task_id": "S4X-00121",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.49666666666666665,
+            "margin": 0.13666666666666666
+          },
+          {
+            "task_id": "S4X-00122",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5133333333333333,
+            "margin": 0.20999999999999996
+          },
+          {
+            "task_id": "S4X-00123",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.59,
+            "margin": 0.32666666666666666
+          },
+          {
+            "task_id": "S4X-00125",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.37333333333333335,
+            "margin": 0.050000000000000044
+          },
+          {
+            "task_id": "S4X-00126",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.5033333333333333,
+            "margin": 0.2033333333333333
+          },
+          {
+            "task_id": "S4X-00127",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.36333333333333334,
+            "margin": 0.030000000000000027
+          },
+          {
+            "task_id": "S4X-00128",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.41,
+            "margin": 0.02999999999999997
+          },
+          {
+            "task_id": "S4X-00129",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.56,
+            "margin": 0.25000000000000006
+          },
+          {
+            "task_id": "S4X-00130",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.54,
+            "margin": 0.2333333333333334
+          },
+          {
+            "task_id": "S4X-00132",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.38666666666666666,
+            "margin": 0.013333333333333308
+          },
+          {
+            "task_id": "S4X-00134",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.43,
+            "margin": 0.1433333333333333
+          },
+          {
+            "task_id": "S4X-00136",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4,
+            "margin": 0.013333333333333364
+          },
+          {
+            "task_id": "S4X-00137",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.37666666666666665,
+            "margin": 0.019999999999999962
+          },
+          {
+            "task_id": "S4X-00138",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.3566666666666667,
+            "margin": 0.016666666666666663
+          },
+          {
+            "task_id": "S4X-00139",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.59,
+            "margin": 0.3033333333333333
+          },
+          {
+            "task_id": "S4X-00140",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.51,
+            "margin": 0.1866666666666667
+          },
+          {
+            "task_id": "S4X-00142",
+            "true": "High",
+            "predicted": "Low",
+            "confidence": 0.3566666666666667,
+            "margin": 0.030000000000000027
+          },
+          {
+            "task_id": "S4X-00143",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.56,
+            "margin": 0.32333333333333336
+          },
+          {
+            "task_id": "S4X-00146",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.42333333333333334,
+            "margin": 0.10666666666666669
+          },
+          {
+            "task_id": "S4X-00147",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.44666666666666666,
+            "margin": 0.09666666666666668
+          },
+          {
+            "task_id": "S4X-00151",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.4266666666666667,
+            "margin": 0.1266666666666667
+          },
+          {
+            "task_id": "S4X-00152",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.37333333333333335,
+            "margin": 0.023333333333333373
+          },
+          {
+            "task_id": "S4X-00153",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.49,
+            "margin": 0.18666666666666665
+          },
+          {
+            "task_id": "S4X-00155",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5966666666666667,
+            "margin": 0.3
+          },
+          {
+            "task_id": "S4X-00157",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4066666666666667,
+            "margin": 0.07666666666666666
+          },
+          {
+            "task_id": "S4X-00159",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.3433333333333333,
+            "margin": 0.0033333333333332993
+          },
+          {
+            "task_id": "S4X-00160",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5566666666666666,
+            "margin": 0.24
+          },
+          {
+            "task_id": "S4X-00161",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4033333333333333,
+            "margin": 0.10333333333333333
+          },
+          {
+            "task_id": "S4X-00163",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.38666666666666666,
+            "margin": 0.02999999999999997
+          },
+          {
+            "task_id": "S4X-00167",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.51,
+            "margin": 0.16000000000000003
+          },
+          {
+            "task_id": "S4X-00168",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.38666666666666666,
+            "margin": 0.0733333333333333
+          },
+          {
+            "task_id": "S4X-00170",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.39666666666666667,
+            "margin": 0.08333333333333331
+          },
+          {
+            "task_id": "S4X-00174",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.41333333333333333,
+            "margin": 0.07666666666666666
+          },
+          {
+            "task_id": "S4X-00175",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.47333333333333333,
+            "margin": 0.09666666666666668
+          },
+          {
+            "task_id": "S4X-00176",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.37,
+            "margin": 0.03666666666666668
+          },
+          {
+            "task_id": "S4X-00179",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.3933333333333333,
+            "margin": 0.08666666666666667
+          },
+          {
+            "task_id": "S4X-00181",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5766666666666667,
+            "margin": 0.31333333333333335
+          },
+          {
+            "task_id": "S4X-00183",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.39666666666666667,
+            "margin": 0.016666666666666663
+          },
+          {
+            "task_id": "S4X-00184",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.36333333333333334,
+            "margin": 0.033333333333333326
+          },
+          {
+            "task_id": "S4X-00186",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.37666666666666665,
+            "margin": 0.033333333333333326
+          },
+          {
+            "task_id": "S4X-00187",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4,
+            "margin": 0.06
+          },
+          {
+            "task_id": "S4X-00188",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5733333333333334,
+            "margin": 0.30000000000000004
+          },
+          {
+            "task_id": "S4X-00189",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.35,
+            "margin": 0.016666666666666663
+          },
+          {
+            "task_id": "S4X-00190",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.38,
+            "margin": 0.006666666666666654
+          },
+          {
+            "task_id": "S4X-00192",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5066666666666667,
+            "margin": 0.15333333333333338
+          },
+          {
+            "task_id": "S4X-00196",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.3433333333333333,
+            "margin": 0.0
+          },
+          {
+            "task_id": "S4X-00198",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.65,
+            "margin": 0.47000000000000003
+          },
+          {
+            "task_id": "S4X-00200",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.42,
+            "margin": 0.10999999999999999
+          },
+          {
+            "task_id": "S4X-00201",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.47,
+            "margin": 0.10666666666666663
+          },
+          {
+            "task_id": "S4X-00202",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.36333333333333334,
+            "margin": 0.010000000000000009
+          },
+          {
+            "task_id": "S4X-00203",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.39,
+            "margin": 0.03666666666666668
+          },
+          {
+            "task_id": "S4X-00205",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.4,
+            "margin": 0.08000000000000002
+          },
+          {
+            "task_id": "S4X-00206",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.41333333333333333,
+            "margin": 0.07
+          },
+          {
+            "task_id": "S4X-00209",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.4033333333333333,
+            "margin": 0.09666666666666668
+          },
+          {
+            "task_id": "S4X-00210",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.44666666666666666,
+            "margin": 0.07666666666666666
+          },
+          {
+            "task_id": "S4X-00212",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.38333333333333336,
+            "margin": 0.040000000000000036
+          },
+          {
+            "task_id": "S4X-00215",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.4633333333333333,
+            "margin": 0.1833333333333333
+          },
+          {
+            "task_id": "S4X-00216",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.49666666666666665,
+            "margin": 0.1833333333333333
+          },
+          {
+            "task_id": "S4X-00219",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.36,
+            "margin": 0.023333333333333317
+          },
+          {
+            "task_id": "S4X-00221",
+            "true": "High",
+            "predicted": "Low",
+            "confidence": 0.34,
+            "margin": 0.003333333333333355
+          },
+          {
+            "task_id": "S4X-00225",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.38333333333333336,
+            "margin": 0.03666666666666668
+          },
+          {
+            "task_id": "S4X-00226",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.37333333333333335,
+            "margin": 0.033333333333333326
+          },
+          {
+            "task_id": "S4X-00230",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.36,
+            "margin": 0.033333333333333326
+          },
+          {
+            "task_id": "S4X-00234",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.39666666666666667,
+            "margin": 0.08000000000000002
+          },
+          {
+            "task_id": "S4X-00237",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.4533333333333333,
+            "margin": 0.019999999999999962
+          },
+          {
+            "task_id": "S4X-00239",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.61,
+            "margin": 0.36666666666666664
+          },
+          {
+            "task_id": "S4X-00243",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5566666666666666,
+            "margin": 0.25
+          },
+          {
+            "task_id": "S4X-00244",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.44,
+            "margin": 0.12666666666666665
+          },
+          {
+            "task_id": "S4X-00248",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4633333333333333,
+            "margin": 0.1433333333333333
+          },
+          {
+            "task_id": "S4X-00251",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5166666666666667,
+            "margin": 0.1766666666666667
+          },
+          {
+            "task_id": "S4X-00256",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.3566666666666667,
+            "margin": 0.023333333333333373
+          },
+          {
+            "task_id": "S4X-00257",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.5233333333333333,
+            "margin": 0.2533333333333333
+          },
+          {
+            "task_id": "S4X-00260",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.36666666666666664,
+            "margin": 0.023333333333333317
+          },
+          {
+            "task_id": "S4X-00261",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.46,
+            "margin": 0.1766666666666667
+          },
+          {
+            "task_id": "S4X-00264",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.38666666666666666,
+            "margin": 0.016666666666666663
+          },
+          {
+            "task_id": "S4X-00267",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.37666666666666665,
+            "margin": 0.006666666666666654
+          },
+          {
+            "task_id": "S4X-00268",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.49666666666666665,
+            "margin": 0.22999999999999998
+          },
+          {
+            "task_id": "S4X-00271",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.4,
+            "margin": 0.08666666666666667
+          },
+          {
+            "task_id": "S4X-00272",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.37666666666666665,
+            "margin": 0.03999999999999998
+          },
+          {
+            "task_id": "S4X-00274",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.37,
+            "margin": 0.0
+          },
+          {
+            "task_id": "S4X-00277",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.4033333333333333,
+            "margin": 0.06
+          },
+          {
+            "task_id": "S4X-00280",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5066666666666667,
+            "margin": 0.22666666666666668
+          },
+          {
+            "task_id": "S4X-00284",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.36333333333333334,
+            "margin": 0.0
+          },
+          {
+            "task_id": "S4X-00285",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.49,
+            "margin": 0.1933333333333333
+          },
+          {
+            "task_id": "S4X-00288",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.39666666666666667,
+            "margin": 0.003333333333333355
+          }
+        ]
+      }
+    },
+    "SVM": {
+      "random_protocol": {
+        "validation_macro_f1": 0.7549384595571271,
+        "test_accuracy": 0.5173611111111112,
+        "test_macro_precision": 0.5095671298978096,
+        "test_macro_recall": 0.5543974302280603,
+        "test_macro_f1": 0.5043550246905698,
+        "test_ece": 0.16752184917643193,
+        "inference_ms_for_test_set": 85.47010004986078,
+        "per_class": [
+          {
+            "label": "High",
+            "precision": 0.4084507042253521,
+            "recall": 0.6170212765957447,
+            "f1": 0.4915254237288136,
+            "support": 47
+          },
+          {
+            "label": "Low",
+            "precision": 0.5405405405405406,
+            "recall": 0.7476635514018691,
+            "f1": 0.6274509803921569,
+            "support": 107
+          },
+          {
+            "label": "Medium",
+            "precision": 0.5797101449275363,
+            "recall": 0.29850746268656714,
+            "f1": 0.39408866995073893,
+            "support": 134
+          }
+        ],
+        "confusion_matrix": [
+          [
+            29,
+            2,
+            16
+          ],
+          [
+            14,
+            80,
+            13
+          ],
+          [
+            28,
+            66,
+            40
+          ]
+        ],
+        "errors": [
+          {
+            "task_id": "S4X-00007",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5675501199793703,
+            "margin": 0.20084129117066202
+          },
+          {
+            "task_id": "S4X-00010",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.8898029680237772,
+            "margin": 0.8061229019250014
+          },
+          {
+            "task_id": "S4X-00012",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.8778951245216657,
+            "margin": 0.7977185229959058
+          },
+          {
+            "task_id": "S4X-00014",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.722660114951102,
+            "margin": 0.527113877466385
+          },
+          {
+            "task_id": "S4X-00015",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.8354921366063996,
+            "margin": 0.7264324169979577
+          },
+          {
+            "task_id": "S4X-00017",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.5644299546556789,
+            "margin": 0.14171582586584686
+          },
+          {
+            "task_id": "S4X-00019",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5720940522417199,
+            "margin": 0.290381283910697
+          },
+          {
+            "task_id": "S4X-00021",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5953352020298712,
+            "margin": 0.32905697522970556
+          },
+          {
+            "task_id": "S4X-00023",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.9216803161121945,
+            "margin": 0.870101104416712
+          },
+          {
+            "task_id": "S4X-00024",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.8183700806304828,
+            "margin": 0.7067070637697647
+          },
+          {
+            "task_id": "S4X-00025",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.8420497605379569,
+            "margin": 0.7408279567868149
+          },
+          {
+            "task_id": "S4X-00027",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.818665170320168,
+            "margin": 0.6548013926295182
+          },
+          {
+            "task_id": "S4X-00028",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.799489128812823,
+            "margin": 0.6844277588220915
+          },
+          {
+            "task_id": "S4X-00029",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.6469146484328802,
+            "margin": 0.46435378650350556
+          },
+          {
+            "task_id": "S4X-00031",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6946151576962606,
+            "margin": 0.41609873790520485
+          },
+          {
+            "task_id": "S4X-00034",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5103756039030469,
+            "margin": 0.13299711694280136
+          },
+          {
+            "task_id": "S4X-00039",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.554878791570474,
+            "margin": 0.172451633378213
+          },
+          {
+            "task_id": "S4X-00040",
+            "true": "High",
+            "predicted": "Low",
+            "confidence": 0.4816854835704233,
+            "margin": 0.08848483700367926
+          },
+          {
+            "task_id": "S4X-00041",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.4952033322390841,
+            "margin": 0.17969656829325575
+          },
+          {
+            "task_id": "S4X-00042",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7183887710894663,
+            "margin": 0.47202268173918394
+          },
+          {
+            "task_id": "S4X-00043",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.6247468091328839,
+            "margin": 0.3906615397609988
+          },
+          {
+            "task_id": "S4X-00044",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5827400721245289,
+            "margin": 0.18642888601341961
+          },
+          {
+            "task_id": "S4X-00046",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.5014878120360211,
+            "margin": 0.03067422439297446
+          },
+          {
+            "task_id": "S4X-00047",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5883694796102592,
+            "margin": 0.1832597279285948
+          },
+          {
+            "task_id": "S4X-00050",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.637976779271738,
+            "margin": 0.45319268925894435
+          },
+          {
+            "task_id": "S4X-00052",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.5527871427648924,
+            "margin": 0.19922142838344392
+          },
+          {
+            "task_id": "S4X-00053",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.7023463069556667,
+            "margin": 0.5063706718048591
+          },
+          {
+            "task_id": "S4X-00054",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5631545333796788,
+            "margin": 0.20143385656136947
+          },
+          {
+            "task_id": "S4X-00055",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.35920886779844424,
+            "margin": 0.0032813987398611077
+          },
+          {
+            "task_id": "S4X-00058",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6941895773166639,
+            "margin": 0.4047348844994631
+          },
+          {
+            "task_id": "S4X-00059",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.39268306701890815,
+            "margin": 0.07332127527322124
+          },
+          {
+            "task_id": "S4X-00067",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6902257709225373,
+            "margin": 0.3836612859412299
+          },
+          {
+            "task_id": "S4X-00074",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5812493794602661,
+            "margin": 0.3240377338013049
+          },
+          {
+            "task_id": "S4X-00075",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.5822939048921183,
+            "margin": 0.267300866640457
+          },
+          {
+            "task_id": "S4X-00077",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.3920745983192437,
+            "margin": 0.016895336404629535
+          },
+          {
+            "task_id": "S4X-00079",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.564263133191904,
+            "margin": 0.2622461034048901
+          },
+          {
+            "task_id": "S4X-00081",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4238887560295561,
+            "margin": 0.009230969055056604
+          },
+          {
+            "task_id": "S4X-00082",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.3670514977752396,
+            "margin": 0.03295617814339502
+          },
+          {
+            "task_id": "S4X-00087",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.7195855719166483,
+            "margin": 0.48118406480081366
+          },
+          {
+            "task_id": "S4X-00089",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5962915749518001,
+            "margin": 0.23807244081876439
+          },
+          {
+            "task_id": "S4X-00092",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7762835989245412,
+            "margin": 0.6429950552873851
+          },
+          {
+            "task_id": "S4X-00100",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.5591864693811571,
+            "margin": 0.23017245989946034
+          },
+          {
+            "task_id": "S4X-00101",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.48336053827981107,
+            "margin": 0.070682795596552
+          },
+          {
+            "task_id": "S4X-00102",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.5509521085893606,
+            "margin": 0.30277501059490525
+          },
+          {
+            "task_id": "S4X-00103",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.5105555659134096,
+            "margin": 0.06505369904363328
+          },
+          {
+            "task_id": "S4X-00107",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.9199599405715361,
+            "margin": 0.8622661457006631
+          },
+          {
+            "task_id": "S4X-00108",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.9676565155239376,
+            "margin": 0.9471777266467066
+          },
+          {
+            "task_id": "S4X-00110",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5602358612536342,
+            "margin": 0.2688417055887136
+          },
+          {
+            "task_id": "S4X-00112",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6466049365969181,
+            "margin": 0.29686979384399803
+          },
+          {
+            "task_id": "S4X-00113",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.7623853705916732,
+            "margin": 0.5686883774420867
+          },
+          {
+            "task_id": "S4X-00117",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5713176307149193,
+            "margin": 0.14968148893730332
+          },
+          {
+            "task_id": "S4X-00120",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.5753667524925291,
+            "margin": 0.361390743875703
+          },
+          {
+            "task_id": "S4X-00121",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5002096421327441,
+            "margin": 0.011852125728544827
+          },
+          {
+            "task_id": "S4X-00122",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.8484050000903812,
+            "margin": 0.7315208866439483
+          },
+          {
+            "task_id": "S4X-00123",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.9357359212536017,
+            "margin": 0.8779159334610478
+          },
+          {
+            "task_id": "S4X-00126",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.8357244467651831,
+            "margin": 0.7444484534994459
+          },
+          {
+            "task_id": "S4X-00128",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6039654098273204,
+            "margin": 0.2989652730641482
+          },
+          {
+            "task_id": "S4X-00129",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7830057823332504,
+            "margin": 0.5714535591721968
+          },
+          {
+            "task_id": "S4X-00130",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.8556328457384655,
+            "margin": 0.7130037946334495
+          },
+          {
+            "task_id": "S4X-00132",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.45801765882139106,
+            "margin": 0.026004605270999848
+          },
+          {
+            "task_id": "S4X-00133",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.5676930675367512,
+            "margin": 0.14576099615464466
+          },
+          {
+            "task_id": "S4X-00134",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.5093623735119889,
+            "margin": 0.21850646001108864
+          },
+          {
+            "task_id": "S4X-00136",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6038698503498702,
+            "margin": 0.22551433348540667
+          },
+          {
+            "task_id": "S4X-00137",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.8531032766088278,
+            "margin": 0.7223856933160704
+          },
+          {
+            "task_id": "S4X-00138",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.534460415224224,
+            "margin": 0.27650761283742414
+          },
+          {
+            "task_id": "S4X-00139",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.8506339014774507,
+            "margin": 0.7312844037771602
+          },
+          {
+            "task_id": "S4X-00140",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7700277808935132,
+            "margin": 0.5464390038071565
+          },
+          {
+            "task_id": "S4X-00143",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.8245137414057327,
+            "margin": 0.6924625630702332
+          },
+          {
+            "task_id": "S4X-00146",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5977113286980202,
+            "margin": 0.28184763932124857
+          },
+          {
+            "task_id": "S4X-00147",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5523691237058218,
+            "margin": 0.12185478312346154
+          },
+          {
+            "task_id": "S4X-00150",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.5046472377286249,
+            "margin": 0.05901601405783691
+          },
+          {
+            "task_id": "S4X-00152",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6668918174312624,
+            "margin": 0.4995421566160597
+          },
+          {
+            "task_id": "S4X-00155",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7029134966406921,
+            "margin": 0.4110827717105535
+          },
+          {
+            "task_id": "S4X-00156",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5820370730672786,
+            "margin": 0.24528811278599383
+          },
+          {
+            "task_id": "S4X-00157",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6811821968446657,
+            "margin": 0.4259730488390892
+          },
+          {
+            "task_id": "S4X-00159",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5180445736151907,
+            "margin": 0.19480060981379843
+          },
+          {
+            "task_id": "S4X-00160",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7007310257999357,
+            "margin": 0.41692954899945084
+          },
+          {
+            "task_id": "S4X-00161",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6250821581857273,
+            "margin": 0.3676275650557414
+          },
+          {
+            "task_id": "S4X-00163",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4425297349783492,
+            "margin": 0.040754656607444206
+          },
+          {
+            "task_id": "S4X-00166",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.627448835991024,
+            "margin": 0.3144994741496423
+          },
+          {
+            "task_id": "S4X-00167",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6276306902865895,
+            "margin": 0.2792464697805391
+          },
+          {
+            "task_id": "S4X-00168",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6245376179672664,
+            "margin": 0.39827356067787345
+          },
+          {
+            "task_id": "S4X-00170",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.758262844584061,
+            "margin": 0.534007455057738
+          },
+          {
+            "task_id": "S4X-00171",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5089843192246115,
+            "margin": 0.040617085483906024
+          },
+          {
+            "task_id": "S4X-00173",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.804215761758749,
+            "margin": 0.656186491955854
+          },
+          {
+            "task_id": "S4X-00175",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5433752625670795,
+            "margin": 0.10406106937055926
+          },
+          {
+            "task_id": "S4X-00177",
+            "true": "High",
+            "predicted": "Low",
+            "confidence": 0.5781445875871999,
+            "margin": 0.29638270280573137
+          },
+          {
+            "task_id": "S4X-00179",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6320038763282014,
+            "margin": 0.3143073187760769
+          },
+          {
+            "task_id": "S4X-00180",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5452932570870545,
+            "margin": 0.13571486864806853
+          },
+          {
+            "task_id": "S4X-00181",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.9094984646670213,
+            "margin": 0.8280563259419603
+          },
+          {
+            "task_id": "S4X-00185",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.5017050343693404,
+            "margin": 0.02643482616479087
+          },
+          {
+            "task_id": "S4X-00186",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.6860673856282674,
+            "margin": 0.5274733251194316
+          },
+          {
+            "task_id": "S4X-00188",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.9129337284162012,
+            "margin": 0.8335268059992642
+          },
+          {
+            "task_id": "S4X-00189",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.51787308093232,
+            "margin": 0.12503442080306038
+          },
+          {
+            "task_id": "S4X-00192",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7084509059776587,
+            "margin": 0.43100627657098967
+          },
+          {
+            "task_id": "S4X-00193",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6497277016546856,
+            "margin": 0.36003930236066206
+          },
+          {
+            "task_id": "S4X-00194",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.7941983340275448,
+            "margin": 0.5999821955610917
+          },
+          {
+            "task_id": "S4X-00198",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.9622359721998828,
+            "margin": 0.9382900775337448
+          },
+          {
+            "task_id": "S4X-00200",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.5423791297086563,
+            "margin": 0.19357024016051033
+          },
+          {
+            "task_id": "S4X-00201",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5567217965561416,
+            "margin": 0.12399477998984587
+          },
+          {
+            "task_id": "S4X-00202",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.8031555247512593,
+            "margin": 0.6225616146871237
+          },
+          {
+            "task_id": "S4X-00203",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.4970054041486012,
+            "margin": 0.23296816906416695
+          },
+          {
+            "task_id": "S4X-00205",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.7016091896088599,
+            "margin": 0.5215646373959789
+          },
+          {
+            "task_id": "S4X-00206",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.887696723859836,
+            "margin": 0.8038880081576399
+          },
+          {
+            "task_id": "S4X-00207",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6343356945163636,
+            "margin": 0.3017236335638366
+          },
+          {
+            "task_id": "S4X-00209",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.6088489737714543,
+            "margin": 0.30028271742799756
+          },
+          {
+            "task_id": "S4X-00212",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6854350088710962,
+            "margin": 0.4230740635227329
+          },
+          {
+            "task_id": "S4X-00213",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.6145236793419212,
+            "margin": 0.3184348442469436
+          },
+          {
+            "task_id": "S4X-00215",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.7225489204673833,
+            "margin": 0.5272176058979826
+          },
+          {
+            "task_id": "S4X-00216",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.6495762900156793,
+            "margin": 0.3472024681887611
+          },
+          {
+            "task_id": "S4X-00219",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.48312947085610464,
+            "margin": 0.12017329725082526
+          },
+          {
+            "task_id": "S4X-00221",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.41369064202213734,
+            "margin": 0.05767176421790493
+          },
+          {
+            "task_id": "S4X-00225",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.7038296728500377,
+            "margin": 0.5480141258251512
+          },
+          {
+            "task_id": "S4X-00229",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.4657714790085377,
+            "margin": 0.10509262549165599
+          },
+          {
+            "task_id": "S4X-00230",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.44753462993345655,
+            "margin": 0.0409788884971477
+          },
+          {
+            "task_id": "S4X-00233",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5796856410735375,
+            "margin": 0.17896838668360904
+          },
+          {
+            "task_id": "S4X-00234",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4935427000665345,
+            "margin": 0.021272541622105456
+          },
+          {
+            "task_id": "S4X-00235",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.6129228154002753,
+            "margin": 0.36940866496773056
+          },
+          {
+            "task_id": "S4X-00243",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.8852969847367229,
+            "margin": 0.7757714135807066
+          },
+          {
+            "task_id": "S4X-00251",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.8821276361668946,
+            "margin": 0.7699793437276802
+          },
+          {
+            "task_id": "S4X-00253",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.5180059252176331,
+            "margin": 0.04839961142797361
+          },
+          {
+            "task_id": "S4X-00256",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.842095664564715,
+            "margin": 0.7164246059959356
+          },
+          {
+            "task_id": "S4X-00257",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.7161941036713548,
+            "margin": 0.5650605168396244
+          },
+          {
+            "task_id": "S4X-00258",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.6643475108444756,
+            "margin": 0.35058551847562663
+          },
+          {
+            "task_id": "S4X-00259",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6830298945658095,
+            "margin": 0.3776373803538755
+          },
+          {
+            "task_id": "S4X-00261",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.5451011461660061,
+            "margin": 0.12678624025764607
+          },
+          {
+            "task_id": "S4X-00263",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.74032702121185,
+            "margin": 0.5665439914070227
+          },
+          {
+            "task_id": "S4X-00264",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.8434651421955937,
+            "margin": 0.7333620909089521
+          },
+          {
+            "task_id": "S4X-00267",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6483129738225483,
+            "margin": 0.34811642581521
+          },
+          {
+            "task_id": "S4X-00268",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.9182850341634224,
+            "margin": 0.8597819054085444
+          },
+          {
+            "task_id": "S4X-00271",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.4188746568566494,
+            "margin": 0.03557994618079929
+          },
+          {
+            "task_id": "S4X-00272",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.43545489593146186,
+            "margin": 0.004262419829072717
+          },
+          {
+            "task_id": "S4X-00273",
+            "true": "Low",
+            "predicted": "Medium",
+            "confidence": 0.718396264242829,
+            "margin": 0.4429065245290514
+          },
+          {
+            "task_id": "S4X-00274",
+            "true": "Low",
+            "predicted": "High",
+            "confidence": 0.4766901963114878,
+            "margin": 0.13730345669852656
+          },
+          {
+            "task_id": "S4X-00277",
+            "true": "High",
+            "predicted": "Medium",
+            "confidence": 0.8044839919511155,
+            "margin": 0.6393598292495786
+          },
+          {
+            "task_id": "S4X-00278",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.6071553725850768,
+            "margin": 0.34632469887462813
+          },
+          {
+            "task_id": "S4X-00280",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.9293101487467037,
+            "margin": 0.8642079859635499
+          },
+          {
+            "task_id": "S4X-00284",
+            "true": "Medium",
+            "predicted": "Low",
+            "confidence": 0.5490022402827689,
+            "margin": 0.1507677995659869
+          },
+          {
+            "task_id": "S4X-00285",
+            "true": "Medium",
+            "predicted": "High",
+            "confidence": 0.8556172238028388,
+            "margin": 0.7297054093783892
+          }
+        ]
+      }
+    }
+  }
+}

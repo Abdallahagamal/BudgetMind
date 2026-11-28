@@ -1,0 +1,8 @@
+embeddings/
+collection/raw_pool/
+collection/score_cache.jsonl
+collection/__pycache__/
+collection/calibration_input.jsonl
+*.pyc
+collection/prepared_candidates.jsonl
+collection/scored_candidates.jsonl

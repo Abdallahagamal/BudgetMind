@@ -1,0 +1,26 @@
+{
+ "majority class (Medium)": {
+  "macro_f1": 0.21169036334913113,
+  "accuracy": 0.4652777777777778
+ },
+ "TYPE only: most common level of the true TYPE": {
+  "macro_f1": 0.31372493338713664,
+  "accuracy": 0.3125
+ },
+ "prompt length only (LogReg on log words)": {
+  "macro_f1": 0.3697655160349078,
+  "accuracy": 0.4097222222222222
+ },
+ "NVIDIA score + two cut points tuned on train (the old round-1 labeller)": {
+  "macro_f1": 0.5228861175972725,
+  "accuracy": 0.5486111111111112
+ },
+ "hand + NVIDIA features only, no embedding (LogReg)": {
+  "macro_f1": 0.5748555238112139,
+  "accuracy": 0.5972222222222222
+ },
+ "frozen embedding + LogReg": {
+  "macro_f1": 0.4641888288060378,
+  "accuracy": 0.4722222222222222
+ }
+}

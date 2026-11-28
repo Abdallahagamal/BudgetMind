@@ -1,0 +1,13 @@
+# collection side only (the training scripts need only Sprint2/requirements.txt + sentence-transformers)
+datasketch
+pyarrow
+requests
+torch            # CUDA build optional; scoring the ~7.6k candidates took tens of minutes on a 2 GB laptop GPU
+transformers<5   # the NVIDIA model's repo has no model_type; load() in score_complexity.py works around it
+huggingface_hub
+sentencepiece
+tiktoken
+protobuf
+sentence-transformers
+scikit-learn
+numpy
