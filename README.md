@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://github.com/user-attachments/assets/7a59b6b3-2c5d-4d41-af7a-9d89db67e73a"
+    src="https://github.com/user-attachments/assets/0a434025-bb09-45f9-9991-5e906573b193"
     width="600"
     alt="GRNEE logo"
   />
