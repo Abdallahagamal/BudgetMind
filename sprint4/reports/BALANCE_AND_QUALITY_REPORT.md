@@ -24,9 +24,9 @@ Training set: **2000 rows**; test set (reserved sources): **288 rows**. Columns:
 | DOMAIN | rows | share |
 |---|---|---|
 | Software Engineering & Technology | 503 | 25.1% |
-| General Knowledge/Cross-Domain | 501 | 25.1% |
-| Language & Communication | 500 | 25.0% |
-| Mathematics & Quantitative | 496 | 24.8% |
+| Mathematics & Quantitative | 502 | 25.1% |
+| Language & Communication | 499 | 24.9% |
+| General Knowledge/Cross-Domain | 496 | 24.8% |
 
 ### TYPE x COMPLEXITY
 
@@ -45,23 +45,23 @@ Training set: **2000 rows**; test set (reserved sources): **288 rows**. Columns:
 
 | DOMAIN | Low | Medium | High |
 |---|---|---|---|
-| General Knowledge/Cross-Domain | 243 | 97 | 161 |
-| Language & Communication | 303 | 190 | 7 |
-| Mathematics & Quantitative | 84 | 154 | 258 |
-| Software Engineering & Technology | 37 | 292 | 174 |
+| General Knowledge/Cross-Domain | 242 | 99 | 155 |
+| Language & Communication | 302 | 190 | 7 |
+| Mathematics & Quantitative | 85 | 154 | 263 |
+| Software Engineering & Technology | 38 | 290 | 175 |
 
 ### TYPE x DOMAIN
 
 | TYPE | General Knowledge/Cross-Domain | Language & Communication | Mathematics & Quantitative | Software Engineering & Technology |
 |---|---|---|---|---|
-| Factual Q&A | 246 | 0 | 2 | 2 |
+| Factual Q&A | 239 | 2 | 9 | 0 |
 | Translation | 0 | 250 | 0 | 0 |
-| Summarization | 149 | 0 | 100 | 1 |
-| Coding & Debugging | 0 | 0 | 0 | 250 |
+| Summarization | 149 | 0 | 99 | 2 |
+| Coding & Debugging | 0 | 1 | 0 | 249 |
 | Mathematical Reasoning | 0 | 0 | 250 | 0 |
-| Analytical/Logical Reasoning | 106 | 0 | 144 | 0 |
+| Analytical/Logical Reasoning | 104 | 0 | 144 | 2 |
 | Architecture & System Design | 0 | 0 | 0 | 250 |
-| Creative & Open-Ended Generation | 0 | 250 | 0 | 0 |
+| Creative & Open-Ended Generation | 4 | 246 | 0 | 0 |
 
 ## 2. How COMPLEXITY was labelled and why
 
@@ -81,7 +81,7 @@ Rebalance rounds: (a) 865 extra candidates (rows read earlier but not selected, 
 
 ## 3. COMPLEXITY balance and why it is not exactly equal
 
-With the type hidden, **High is rare in public data**. After the text-only relabel the set had Low 656 / Medium 967 / High 377 (gap 590). Re-selecting with type-blind labels gave 687 / 767 / 546 (gap 221), and adding hard multi-hop and puzzle sources gave the current Low 667, Medium 733, High 600 (largest gap 133); DOMAIN 501, 500, 496, 503 (largest gap 7); TYPE exactly 250 each.
+With the type hidden, **High is rare in public data**. After the text-only relabel the set had Low 656 / Medium 967 / High 377 (gap 590). Re-selecting with type-blind labels gave 687 / 767 / 546 (gap 221), and adding hard multi-hop and puzzle sources gave the current Low 667, Medium 733, High 600 (largest gap 133); DOMAIN 496, 499, 502, 503 (largest gap 7); TYPE exactly 250 each.
 
 The solver also keeps every TYPE at >= 15% of each level where the supply allows, no TYPE above 60% of one level (Creative and Architecture excepted), and DOMAIN within 4 rows of 500, so COMPLEXITY is not bought by making a TYPE all-High. Equal levels are limited by the 40% per-source cap and by missing hard prompts for Creative (3 High rows in the whole pool) and Translation (4); Architecture has no Low rows.
 
@@ -150,7 +150,7 @@ LLM-generated rows (third-party sets): **57 (2.9%)**, all in Architecture & Syst
 | labels_valid | PASS |  |
 | complexity_levels_all_present | PASS | {'High': 600, 'Medium': 733, 'Low': 667} |
 | complexity_max_gap | **FAIL** | gap=133 |
-| domain_all_present | PASS | {'General Knowledge/Cross-Domain': 501, 'Language & Communication': 500, 'Mathematics & Quantitative': 496, 'Software Engineering  |
+| domain_all_present | PASS | {'General Knowledge/Cross-Domain': 496, 'Language & Communication': 499, 'Mathematics & Quantitative': 502, 'Software Engineering  |
 | domain_max_gap_le_2pct | PASS | gap=7 |
 | complexity_score_matches_label | PASS |  |
 | test_types_equal | PASS | {'Mathematical Reasoning': 36, 'Analytical/Logical Reasoning': 36, 'Architecture & System Design': 36, 'Factual Q&A': 36, 'Coding  |
@@ -184,9 +184,9 @@ LLM-generated rows (third-party sets): **57 (2.9%)**, all in Architecture & Syst
 | COMPLEXITY | LogisticRegression | 0.752 | 0.470 | +0.282 | 0.212 |
 | COMPLEXITY | SVM | 0.755 | 0.504 | +0.251 | 0.212 |
 | COMPLEXITY | RandomForest | 0.675 | 0.467 | +0.207 | 0.212 |
-| DOMAIN | LogisticRegression | 0.935 | 0.821 | +0.115 | 0.100 |
-| DOMAIN | SVM | 0.955 | 0.874 | +0.081 | 0.100 |
-| DOMAIN | RandomForest | 0.935 | 0.750 | +0.186 | 0.100 |
+| DOMAIN | LogisticRegression | 0.920 | 0.783 | +0.138 | 0.058 |
+| DOMAIN | SVM | 0.950 | 0.833 | +0.117 | 0.058 |
+| DOMAIN | RandomForest | 0.941 | 0.735 | +0.206 | 0.058 |
 
 COMPLEXITY per class on unseen sources (LogisticRegression): High F1 0.48 (n=47); Low F1 0.62 (n=107); Medium F1 0.31 (n=134).
 

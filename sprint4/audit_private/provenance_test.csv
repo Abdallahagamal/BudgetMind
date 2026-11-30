@@ -4,7 +4,7 @@ S4X-00002,"Elena had a lot of skills in the bedroom but Felicia had few skills. 
 
 Which option correctly fills in the blank (_)?
 A. Elena
-B. Felicia",Analytical/Logical Reasoning,0.17,Low,General Knowledge/Cross-Domain,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
+B. Felicia",Analytical/Logical Reasoning,0.17,Low,Language & Communication,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
 S4X-00003,Can you explain me about Clean Architecture in software development please?,Architecture & System Design,0.5,Medium,Software Engineering & Technology,helpsteer_arch,nvidia/HelpSteer2,CC BY 4.0,real-native,False,{},3,type-blind-reread,,3,3
 S4X-00004,How many Hellraiser movies are there?,Factual Q&A,0.17,Low,General Knowledge/Cross-Domain,mintaka,AmazonScience/mintaka [en],CC BY 4.0,real-curated,False,{},1,type-blind-reread,,1,1
 S4X-00005,"Is there a library in go that will generate migrations for me?
@@ -130,7 +130,7 @@ S4X-00038,"While planning her sister's birthday party, John decided to order a c
 
 Which option correctly fills in the blank (_)?
 A. cake
-B. dinner",Analytical/Logical Reasoning,0.17,Low,General Knowledge/Cross-Domain,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,2,1
+B. dinner",Analytical/Logical Reasoning,0.17,Low,Language & Communication,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,2,1
 S4X-00039,"Write a concise summary of the following.
 
 """"""
@@ -307,7 +307,7 @@ S4X-00071,"After years of planning, Amy managed to ruin the business owned by Mo
 
 Which option correctly fills in the blank (_)?
 A. Amy
-B. Monica",Analytical/Logical Reasoning,0.17,Low,General Knowledge/Cross-Domain,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
+B. Monica",Analytical/Logical Reasoning,0.17,Low,Language & Communication,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
 S4X-00072,"An athlete whirls a discus in a circle of radius 80.0 cm. At a certain instant, the athlete is rotating at 10.0 rad / s and the angular speed is increasing at 50.0 rad / s^2. At this instant, find the magnitude (Unit: m / s^2) of the acceleration. Return the numeric value.",Mathematical Reasoning,0.67,Medium,Mathematics & Quantitative,theoremqa,TIGER-Lab/TheoremQA,MIT,real-curated,False,{},4,type-blind-reread,,4,4
 S4X-00073,Write a poem about the impacts of social media on society. Mention infinite scrolling. Thanks!,Creative & Open-Ended Generation,0.33,Low,Language & Communication,helpsteer_creative,nvidia/HelpSteer2,CC BY 4.0,real-native,False,{},2,type-blind-reread+adjudicated,,2,3
 S4X-00074,"At the 1994 Oscars, which movie didn't win anything, despite receiving seven nominations?",Factual Q&A,0.5,Medium,General Knowledge/Cross-Domain,mintaka,AmazonScience/mintaka [en],CC BY 4.0,real-curated,False,{},3,type-blind-reread,,3,3
@@ -324,7 +324,7 @@ S4X-00076,"Carrie needs to hire someone to take Emily place at the fabric store,
 
 Which option correctly fills in the blank (_)?
 A. Carrie
-B. Emily",Analytical/Logical Reasoning,0.17,Low,General Knowledge/Cross-Domain,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
+B. Emily",Analytical/Logical Reasoning,0.17,Low,Language & Communication,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
 S4X-00077,Which governors of Virginia have not been Democrat since the year 2000?,Factual Q&A,0.5,Medium,General Knowledge/Cross-Domain,mintaka,AmazonScience/mintaka [en],CC BY 4.0,real-curated,False,{},3,type-blind-reread,,4,3
 S4X-00078,"Execute a list of bash scripts with a specified delay between each script.
 The function should raise the exception for: ValueError: If the delay is negative or no scripts are provided.
@@ -347,7 +347,7 @@ Options:
 (C) 01/01/1930
 (D) 12/31/1929
 (E) 10/01/1930
-(F) 02/27/1930",Analytical/Logical Reasoning,0.5,Medium,General Knowledge/Cross-Domain,bbh,lukaemon/bbh,MIT,real-curated,False,"{""task"": ""date_understanding""}",3,type-blind-reread,,3,3
+(F) 02/27/1930",Analytical/Logical Reasoning,0.5,Medium,Mathematics & Quantitative,bbh,lukaemon/bbh,MIT,real-curated,False,"{""task"": ""date_understanding""}",3,type-blind-reread,,3,3
 S4X-00082,What is the order of the element 5 in U_8?,Mathematical Reasoning,0.67,Medium,Mathematics & Quantitative,theoremqa,TIGER-Lab/TheoremQA,MIT,real-curated,False,{},4,type-blind-reread,,3,4
 S4X-00083,"can you write a short space opera story spanning multiple generations in the style of isac Asmiov, mixed with Tolkien and George Raymond Richard Martin",Creative & Open-Ended Generation,0.67,Medium,Language & Communication,helpsteer_creative,nvidia/HelpSteer2,CC BY 4.0,real-native,False,{},4,type-blind-reread+adjudicated,,4,5
 S4X-00084,"Here is a Greek sentence. Translate it into English.
@@ -423,7 +423,7 @@ S4X-00098,"The writer tried to write the paragraph on the paper but the _ was to
 
 Which option correctly fills in the blank (_)?
 A. paragraph
-B. paper",Analytical/Logical Reasoning,0.17,Low,General Knowledge/Cross-Domain,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
+B. paper",Analytical/Logical Reasoning,0.17,Low,Language & Communication,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
 S4X-00099,"Is the following sentence plausible? ""Robin Lehner launched the desperation heave.""",Analytical/Logical Reasoning,0.33,Low,General Knowledge/Cross-Domain,bbh,lukaemon/bbh,MIT,real-curated,False,"{""task"": ""sports_understanding""}",2,type-blind-reread,,2,2
 S4X-00100,how can we store 100TB of email headers using one or more affordable yet scalable products offered by Google Cloud so that we can query the data using SQL in a performant manner?,Architecture & System Design,0.83,High,Software Engineering & Technology,helpsteer_arch,nvidia/HelpSteer2,CC BY 4.0,real-native,False,{},5,type-blind-reread,,5,5
 S4X-00101,Who was a former actor and president of the United States?,Factual Q&A,0.17,Low,General Knowledge/Cross-Domain,mintaka,AmazonScience/mintaka [en],CC BY 4.0,real-curated,False,{},1,type-blind-reread,,1,1
@@ -483,7 +483,7 @@ S4X-00119,"John needed more plaster to cover the wound on his skin because the _
 
 Which option correctly fills in the blank (_)?
 A. plaster
-B. wound",Analytical/Logical Reasoning,0.17,Low,General Knowledge/Cross-Domain,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
+B. wound",Analytical/Logical Reasoning,0.17,Low,Language & Communication,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
 S4X-00120,"Translate from English into Czech.
 
 English: Resembling a television remote, the controller uses two sensors placed near the user's television to triangulate its position in three-dimensional space.
@@ -708,7 +708,7 @@ S4X-00158,"Because Felicia had less willpower than Amy, it was easier for _ to s
 
 Which option correctly fills in the blank (_)?
 A. Felicia
-B. Amy",Analytical/Logical Reasoning,0.17,Low,General Knowledge/Cross-Domain,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
+B. Amy",Analytical/Logical Reasoning,0.17,Low,Language & Communication,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
 S4X-00159,What is the Greek translation of: Compression depth 900 mm Frequency 2400 Length of the working plate 1070 mm Width of the working plate 800 mm Speed rate 28 m/min,Translation,0.5,Medium,Language & Communication,opus_paracrawl,Helsinki-NLP/opus_paracrawl,CC0-1.0,real-wrapped,False,"{""pair"": ""el-en""}",3,type-blind-reread,,3,3
 S4X-00160,"Write a poem about how ""this girl doesn't give me butterflies becasue butterflies leave after a while and my feelings for her will not leave me that easily because they are here to stay.",Creative & Open-Ended Generation,0.5,Medium,Language & Communication,helpsteer_creative,nvidia/HelpSteer2,CC BY 4.0,real-native,False,{},3,type-blind-reread,,3,3
 S4X-00161,"Give me the Korean version of this: Crown Office, which is in overall charge of prosecutions, has indicated to journalists that no further comment will be made at least until indictment.",Translation,0.5,Medium,Language & Communication,flores200,facebookresearch/flores (FLORES-200),CC BY-SA 4.0,real-wrapped,False,"{""pair"": ""kor_Hang""}",3,type-blind-reread+adjudicated,,2,3
@@ -857,7 +857,7 @@ S4X-00195,"While at the gym, Michael was teaching Nelson to stretch because _ wo
 
 Which option correctly fills in the blank (_)?
 A. Michael
-B. Nelson",Analytical/Logical Reasoning,0.17,Low,General Knowledge/Cross-Domain,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
+B. Nelson",Analytical/Logical Reasoning,0.17,Low,Language & Communication,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
 S4X-00196,"Can you condense this into a few bullet points?
 
 background: 1 stick of butter = 1/2 cup. chocolate chip cookies require 1 cup of butter. rice krispy treats require 1/4 cup of butter.
@@ -986,7 +986,7 @@ S4X-00218,"The costume that Samantha asked Laura to make fit perfectly; _ was pr
 
 Which option correctly fills in the blank (_)?
 A. Samantha
-B. Laura",Analytical/Logical Reasoning,0.17,Low,General Knowledge/Cross-Domain,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
+B. Laura",Analytical/Logical Reasoning,0.17,Low,Language & Communication,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
 S4X-00219,"Which elections did Howie Hawkins run in, but not win?",Factual Q&A,0.5,Medium,General Knowledge/Cross-Domain,mintaka,AmazonScience/mintaka [en],CC BY 4.0,real-curated,False,{},3,type-blind-reread,,4,3
 S4X-00220,"Save a Pandas DataFrame to a JSON file in a specified directory.
 Note that: The function manipulates a Pandas DataFrame and saves it as a JSON file.
@@ -1004,7 +1004,7 @@ S4X-00222,"The boss did not give Cynthia an award, but gave one to Betty, theref
 
 Which option correctly fills in the blank (_)?
 A. Cynthia
-B. Betty",Analytical/Logical Reasoning,0.17,Low,General Knowledge/Cross-Domain,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
+B. Betty",Analytical/Logical Reasoning,0.17,Low,Language & Communication,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
 S4X-00223,Write a poem regarding a lovely wife,Creative & Open-Ended Generation,0.17,Low,Language & Communication,helpsteer_creative,nvidia/HelpSteer2,CC BY 4.0,real-native,False,{},1,type-blind-reread,,1,1
 S4X-00224,"Summarize the following text in one sentence. Make sure to put the events in chronological order.
 
@@ -1071,7 +1071,7 @@ S4X-00242,"The testing results showed that heroin was more dangerous than meth i
 
 Which option correctly fills in the blank (_)?
 A. heroin
-B. meth",Analytical/Logical Reasoning,0.17,Low,General Knowledge/Cross-Domain,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
+B. meth",Analytical/Logical Reasoning,0.17,Low,Language & Communication,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
 S4X-00243,"Please write a limerick based on Hegel's ""Phenomenology of Spirit""",Creative & Open-Ended Generation,0.67,Medium,Language & Communication,helpsteer_creative,nvidia/HelpSteer2,CC BY 4.0,real-native,False,{},4,type-blind-reread,,3,4
 S4X-00244,Design an API rate limiter,Architecture & System Design,0.83,High,Software Engineering & Technology,system_design_primer,donnemartin/system-design-primer,CC BY 4.0,real-curated,False,{},5,type-blind-reread,,5,5
 S4X-00245,How many Guardians of the Galaxy movies are there?,Factual Q&A,0.17,Low,General Knowledge/Cross-Domain,mintaka,AmazonScience/mintaka [en],CC BY 4.0,real-curated,False,{},1,type-blind-reread,,1,1
@@ -1083,7 +1083,7 @@ S4X-00249,"Adam wanted to have a big garden and Nelson did not because _ loved b
 
 Which option correctly fills in the blank (_)?
 A. Adam
-B. Nelson",Analytical/Logical Reasoning,0.17,Low,General Knowledge/Cross-Domain,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
+B. Nelson",Analytical/Logical Reasoning,0.17,Low,Language & Communication,winogrande,allenai/winogrande,Apache-2.0,real-curated,False,{},1,type-blind-reread,,1,1
 S4X-00250,"Convert this text from Greek to English:
 
 Τα αναγνωριστικά εγγράφου εκχωρούνται αυτόματα σε απεσταλμένα αρχεία και αυτό το αναγνωριστικό θα ακλουθεί το στοιχείο για ολόκληρο τον κύκλο ζωής του.",Translation,0.5,Medium,Language & Communication,opus_paracrawl,Helsinki-NLP/opus_paracrawl,CC0-1.0,real-wrapped,False,"{""pair"": ""el-en""}",3,type-blind-reread+adjudicated,,2,3
@@ -1208,7 +1208,7 @@ Options:
 (C) 03/02/1986
 (D) 12/02/2032
 (E) 12/02/2062
-(F) 02/06/1987",Analytical/Logical Reasoning,0.67,Medium,General Knowledge/Cross-Domain,bbh,lukaemon/bbh,MIT,real-curated,False,"{""task"": ""date_understanding""}",4,type-blind-reread,,3,4
+(F) 02/06/1987",Analytical/Logical Reasoning,0.67,Medium,Mathematics & Quantitative,bbh,lukaemon/bbh,MIT,real-curated,False,"{""task"": ""date_understanding""}",4,type-blind-reread,,3,4
 S4X-00279,The Relativistic Heavy Ion Collider (RHIC) at the Brookhaven National Laboratory collides gold ions onto other gold ions head on. The energy of the gold ions is 100 GeV per nucleon. What is the center-of-mass energy of the collision in TeV?,Mathematical Reasoning,0.67,Medium,Mathematics & Quantitative,theoremqa,TIGER-Lab/TheoremQA,MIT,real-curated,False,{},4,type-blind-reread+adjudicated,,5,4
 S4X-00280,"Write a riddle about embroidery that has the answer ""needle"". Include keywords 'afternoon' and 'distressed' in the response. Don't use any commas in your answer.",Creative & Open-Ended Generation,0.67,Medium,Language & Communication,ifeval_creative,google/IFEval,Apache-2.0,real-native,False,{},4,type-blind-reread,,3,4
 S4X-00281,"In the following sentences, explain the antecedent of the pronoun (which thing the pronoun refers to), or state that it is ambiguous.

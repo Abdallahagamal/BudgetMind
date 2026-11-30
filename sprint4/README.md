@@ -1,6 +1,32 @@
-# Sprint 4 — Balanced, source-separated dataset (schema 4.1, round 6)
+# Sprint 4 — Balanced, source-separated dataset (schema 4.1, round 7)
 
-**2,000 training rows · TYPE exactly 250 each · DOMAIN 503 / 501 / 500 / 496 · COMPLEXITY Low 667 / Medium 733 / High 600 (text-only labels; largest gap 133) · 288 test rows from reserved sources (36 per TYPE; Low 107, Medium 134, High 47).**
+**2,000 training rows · TYPE exactly 250 each · DOMAIN 496 / 499 / 502 / 503 · COMPLEXITY Low 667 / Medium 733 / High 600 (text-only labels; largest gap 133) · 288 test rows from reserved sources (36 per TYPE; Low 107, Medium 134, High 47; DOMAIN GK 91, Language 87, Software 72, Maths 38).**
+
+> **`collection/` now holds only what the models, the checks and the reports need** (validator, summary and report generators, the COMPLEXITY calibration scripts, the NVIDIA score cache, the two label rubrics, `sources.py` and its helpers). The scripts that built the dataset (fetching, blind labelling, selection) and their intermediate files are no longer in the repository; they are named in the round history below for the record. A full copy of the earlier folder is kept outside the repository by the project owner.
+
+## Round 8: TYPE and DOMAIN model with TF-IDF added (`models/{type,domain}_text_embedding_svm_sprint4.pkl`)
+
+| Item | Detail |
+|---|---|
+| Change | MiniLM embedding **plus TF-IDF** (word 1-2 grams, char 2-5 grams) -> calibrated linear SVM. `training/text_embedding_svm.py` (model code) and `training/train_text_embedding_svm.py` (trains on the 2,000 training rows, reads the test file once). Metrics in `results/{type,domain}_text_embedding_svm_results.json` and `reports/summary_metrics.json`. |
+| Result (reserved test sources) | TYPE macro-F1 **0.887** (accuracy 0.889, ECE 0.046); DOMAIN **0.832** (accuracy 0.833, ECE 0.042). Before: TYPE 0.806 (LogReg) / 0.824 (SVM); DOMAIN 0.783 / 0.833. |
+| How it was chosen | Five variants (LogReg / SVM on the embedding alone, LogReg / linear SVM / RBF SVM with TF-IDF) compared with source-grouped 5-fold cross-validation on the training file plus one read of the test file. TF-IDF helped in both measures for TYPE (grouped-CV F1 0.46 -> 0.52-0.53, test 0.82-0.83 -> 0.88-0.89). For DOMAIN the gain over the current SVM is inside the noise on the test file (0.84 vs 0.83-0.86); grouped-CV rose 0.57 -> 0.60-0.61. The three TF-IDF variants differ by 1-2 points, less than the error of a 288-row test set, so the simplest and fastest (linear SVM) was kept. |
+| **Not a drop-in for the Sprint 2 service** | Those models take only the embedding. These take the text too: `predict(bundle, texts, embeddings)` or `predict_text(bundle, texts)` (computes the MiniLM vectors itself). `Sprint2/src/service` and the demo still load their own Sprint 2/3 models and were **not changed**. The old embedding-only `models/{type,domain}_classifier_sprint4.pkl` (LogReg) stay for that interface. |
+| Final numbers | `results/final_results.json` is **generated**, not typed: `collection/make_final_results.py` reads the dataset and the files in `results/`; it also runs at the end of `collection/make_summary.py`. After a data or model change: `training/train_on_sprint4.py` -> `training/train_text_embedding_svm.py` -> `training/train_complexity_v2.py` -> `collection/make_summary.py` (refreshes `reports/summary_metrics.json` and `results/final_results.json`). |
+| Size | 12 MB (TYPE) and 7 MB (DOMAIN) pickle files, because they hold the TF-IDF vocabularies. |
+| Caveats | The 288-row test file is small (about +/-2 points). Very short numeric prompts get low confidence ("What is 17% of 2400?": TYPE 0.52, DOMAIN General Knowledge 0.61), which is the kind of prompt where TF-IDF has few words to use. |
+
+## Round 7: DOMAIN re-read from the text only (36 labels changed)
+
+| Item | Detail |
+|---|---|
+| Why | In the training file DOMAIN followed TYPE closely: knowing only the true TYPE (no text) predicts DOMAIN with accuracy 0.875 on the test file, as good as the DOMAIN model itself (0.83-0.88). The rule was also mixed (Translation and Creative by task, Summarization and Analytical by subject). |
+| Rule | `collection/DOMAIN_RUBRIC.md`: which field of knowledge or skill a good answer needs, judged from the prompt text only (SWE, then MATH, then LANG, else GK, with tie-breaks). |
+| Check on 134 test rows | Two independent blind labellers (Sonnet, Haiku) agreed with each other 97% and with the old labels 97-100%. The 34 test rows the SVM got wrong kept their old label, so those were model errors. |
+| Full re-read | All 2,288 rows were relabelled blind (Sonnet, one pass, text only). 142 labels differed. **Applied: the 36 that follow directly from the rubric** (12 Winogrande-style pronoun puzzles -> Language, calculation questions -> Maths, 4 Creative -> GK, ...; 22 train, 14 test). **Not applied: 106 that depend on two open conventions**: 63 "facts and rules" logic puzzles (currently Maths, the re-read says GK) and 43 summaries of machine-learning abstracts (currently GK, the re-read says Software). Applying them would also unbalance DOMAIN (Maths 439, Software 546). |
+| Trace | `audit_private/domain_relabel_changes.json` lists every changed row (old and new label). Backup of the files before the change: outside the repository. |
+| Effect on models | DOMAIN test macro-F1 fell: LogReg 0.821 -> 0.783, SVM 0.874 -> 0.833 (accuracy 0.830 -> 0.788, 0.882 -> 0.833). Reason: 12 of the 14 changed test rows are Winogrande-style pronoun puzzles now labelled Language, and the training file has no such rows. The test is harder and more honest, not the model worse. TYPE and COMPLEXITY models are unchanged. |
+| Caveats | One AI labeller read the full set once; 208 rows were flagged "unsure". The 134-row check is on test rows only. |
 
 ## Round 6: more hard sources, COMPLEXITY gap 221 -> 133 (other labels kept balanced)
 

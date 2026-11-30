@@ -1,0 +1,258 @@
+{
+ "method": "text-only blind relabel of all 2288 rows with DOMAIN_RUBRIC (2026-11-30); only the changes that do not come from two convention choices (RuleTaker logic puzzles Math->GK, ML-paper summaries GK->SWE) were applied",
+ "n": 36,
+ "changes": [
+  {
+   "task_id": "S4T-00032",
+   "type": "Creative & Open-Ended Generation",
+   "old_domain": "Language & Communication",
+   "new_domain": "General Knowledge/Cross-Domain",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-00107",
+   "type": "Factual Q&A",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Mathematics & Quantitative",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-00108",
+   "type": "Summarization",
+   "old_domain": "Mathematics & Quantitative",
+   "new_domain": "General Knowledge/Cross-Domain",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-00164",
+   "type": "Factual Q&A",
+   "old_domain": "Software Engineering & Technology",
+   "new_domain": "General Knowledge/Cross-Domain",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-00197",
+   "type": "Factual Q&A",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Mathematics & Quantitative",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-00250",
+   "type": "Factual Q&A",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Language & Communication",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-00444",
+   "type": "Factual Q&A",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Mathematics & Quantitative",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-00490",
+   "type": "Factual Q&A",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Mathematics & Quantitative",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-00511",
+   "type": "Creative & Open-Ended Generation",
+   "old_domain": "Language & Communication",
+   "new_domain": "General Knowledge/Cross-Domain",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-00651",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Mathematics & Quantitative",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-00680",
+   "type": "Factual Q&A",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Mathematics & Quantitative",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-00852",
+   "type": "Creative & Open-Ended Generation",
+   "old_domain": "Language & Communication",
+   "new_domain": "General Knowledge/Cross-Domain",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-00857",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Software Engineering & Technology",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-00891",
+   "type": "Summarization",
+   "old_domain": "Mathematics & Quantitative",
+   "new_domain": "Software Engineering & Technology",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-01076",
+   "type": "Coding & Debugging",
+   "old_domain": "Software Engineering & Technology",
+   "new_domain": "Language & Communication",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-01081",
+   "type": "Summarization",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Mathematics & Quantitative",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-01235",
+   "type": "Creative & Open-Ended Generation",
+   "old_domain": "Language & Communication",
+   "new_domain": "General Knowledge/Cross-Domain",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-01321",
+   "type": "Factual Q&A",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Language & Communication",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-01410",
+   "type": "Factual Q&A",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Mathematics & Quantitative",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-01577",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "Mathematics & Quantitative",
+   "new_domain": "Software Engineering & Technology",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-01644",
+   "type": "Factual Q&A",
+   "old_domain": "Software Engineering & Technology",
+   "new_domain": "General Knowledge/Cross-Domain",
+   "split": "train"
+  },
+  {
+   "task_id": "S4T-01666",
+   "type": "Factual Q&A",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Mathematics & Quantitative",
+   "split": "train"
+  },
+  {
+   "task_id": "S4X-00002",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Language & Communication",
+   "split": "test"
+  },
+  {
+   "task_id": "S4X-00038",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Language & Communication",
+   "split": "test"
+  },
+  {
+   "task_id": "S4X-00071",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Language & Communication",
+   "split": "test"
+  },
+  {
+   "task_id": "S4X-00076",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Language & Communication",
+   "split": "test"
+  },
+  {
+   "task_id": "S4X-00081",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Mathematics & Quantitative",
+   "split": "test"
+  },
+  {
+   "task_id": "S4X-00098",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Language & Communication",
+   "split": "test"
+  },
+  {
+   "task_id": "S4X-00119",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Language & Communication",
+   "split": "test"
+  },
+  {
+   "task_id": "S4X-00158",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Language & Communication",
+   "split": "test"
+  },
+  {
+   "task_id": "S4X-00195",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Language & Communication",
+   "split": "test"
+  },
+  {
+   "task_id": "S4X-00218",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Language & Communication",
+   "split": "test"
+  },
+  {
+   "task_id": "S4X-00222",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Language & Communication",
+   "split": "test"
+  },
+  {
+   "task_id": "S4X-00242",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Language & Communication",
+   "split": "test"
+  },
+  {
+   "task_id": "S4X-00249",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Language & Communication",
+   "split": "test"
+  },
+  {
+   "task_id": "S4X-00278",
+   "type": "Analytical/Logical Reasoning",
+   "old_domain": "General Knowledge/Cross-Domain",
+   "new_domain": "Mathematics & Quantitative",
+   "split": "test"
+  }
+ ]
+}

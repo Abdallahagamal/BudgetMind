@@ -26,9 +26,9 @@
   "Low": 667
  },
  "domain_distribution": {
-  "General Knowledge/Cross-Domain": 501,
-  "Language & Communication": 500,
-  "Mathematics & Quantitative": 496,
+  "General Knowledge/Cross-Domain": 496,
+  "Language & Communication": 499,
+  "Mathematics & Quantitative": 502,
   "Software Engineering & Technology": 503
  },
  "complexity_levels_all_present": {
@@ -46,9 +46,9 @@
  "domain_all_present": {
   "pass": true,
   "detail": {
-   "General Knowledge/Cross-Domain": 501,
-   "Language & Communication": 500,
-   "Mathematics & Quantitative": 496,
+   "General Knowledge/Cross-Domain": 496,
+   "Language & Communication": 499,
+   "Mathematics & Quantitative": 502,
    "Software Engineering & Technology": 503
   }
  },

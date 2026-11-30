@@ -1,0 +1,355 @@
+{
+  "dimension": "type",
+  "model": "MiniLM embedding + TF-IDF (word 1-2, char 2-5), LinearSVC C=0.5 balanced, sigmoid-calibrated (cv=3)",
+  "n_train": 2000,
+  "n_test": 288,
+  "labels": [
+    "Analytical/Logical Reasoning",
+    "Architecture & System Design",
+    "Coding & Debugging",
+    "Creative & Open-Ended Generation",
+    "Factual Q&A",
+    "Mathematical Reasoning",
+    "Summarization",
+    "Translation"
+  ],
+  "n_validation": 200,
+  "validation_macro_f1": 0.9641399286987522,
+  "test_accuracy": 0.8888888888888888,
+  "test_macro_f1": 0.887023712954455,
+  "test_ece": 0.046161347703764344,
+  "per_class": [
+    {
+      "label": "Analytical/Logical Reasoning",
+      "precision": 0.9259259259259259,
+      "recall": 0.6944444444444444,
+      "f1": 0.7936507936507936,
+      "support": 36
+    },
+    {
+      "label": "Architecture & System Design",
+      "precision": 0.967741935483871,
+      "recall": 0.8333333333333334,
+      "f1": 0.8955223880597015,
+      "support": 36
+    },
+    {
+      "label": "Coding & Debugging",
+      "precision": 0.85,
+      "recall": 0.9444444444444444,
+      "f1": 0.8947368421052632,
+      "support": 36
+    },
+    {
+      "label": "Creative & Open-Ended Generation",
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1": 0.9230769230769231,
+      "support": 36
+    },
+    {
+      "label": "Factual Q&A",
+      "precision": 0.8181818181818182,
+      "recall": 1.0,
+      "f1": 0.9,
+      "support": 36
+    },
+    {
+      "label": "Mathematical Reasoning",
+      "precision": 0.8529411764705882,
+      "recall": 0.8055555555555556,
+      "f1": 0.8285714285714286,
+      "support": 36
+    },
+    {
+      "label": "Summarization",
+      "precision": 0.8918918918918919,
+      "recall": 0.9166666666666666,
+      "f1": 0.9041095890410958,
+      "support": 36
+    },
+    {
+      "label": "Translation",
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "f1": 0.9565217391304348,
+      "support": 36
+    }
+  ],
+  "confusion_matrix": [
+    [
+      25,
+      0,
+      0,
+      3,
+      3,
+      3,
+      2,
+      0
+    ],
+    [
+      0,
+      30,
+      5,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      34,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      0,
+      3,
+      29,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      33,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1,
+      33
+    ]
+  ],
+  "errors": [
+    {
+      "task_id": "S4X-00019",
+      "true": "Analytical/Logical Reasoning",
+      "predicted": "Creative & Open-Ended Generation",
+      "confidence": 0.5814215766049278
+    },
+    {
+      "task_id": "S4X-00033",
+      "true": "Summarization",
+      "predicted": "Creative & Open-Ended Generation",
+      "confidence": 0.5771640129070074
+    },
+    {
+      "task_id": "S4X-00053",
+      "true": "Architecture & System Design",
+      "predicted": "Mathematical Reasoning",
+      "confidence": 0.45319381465191483
+    },
+    {
+      "task_id": "S4X-00056",
+      "true": "Summarization",
+      "predicted": "Creative & Open-Ended Generation",
+      "confidence": 0.41124072269084566
+    },
+    {
+      "task_id": "S4X-00059",
+      "true": "Coding & Debugging",
+      "predicted": "Mathematical Reasoning",
+      "confidence": 0.6500299291009098
+    },
+    {
+      "task_id": "S4X-00079",
+      "true": "Mathematical Reasoning",
+      "predicted": "Analytical/Logical Reasoning",
+      "confidence": 0.6379570049697204
+    },
+    {
+      "task_id": "S4X-00081",
+      "true": "Analytical/Logical Reasoning",
+      "predicted": "Mathematical Reasoning",
+      "confidence": 0.7590366691302678
+    },
+    {
+      "task_id": "S4X-00082",
+      "true": "Mathematical Reasoning",
+      "predicted": "Factual Q&A",
+      "confidence": 0.9092471814327058
+    },
+    {
+      "task_id": "S4X-00085",
+      "true": "Architecture & System Design",
+      "predicted": "Coding & Debugging",
+      "confidence": 0.6962654972503518
+    },
+    {
+      "task_id": "S4X-00092",
+      "true": "Translation",
+      "predicted": "Factual Q&A",
+      "confidence": 0.45189595510441544
+    },
+    {
+      "task_id": "S4X-00098",
+      "true": "Analytical/Logical Reasoning",
+      "predicted": "Creative & Open-Ended Generation",
+      "confidence": 0.5520958335270647
+    },
+    {
+      "task_id": "S4X-00108",
+      "true": "Mathematical Reasoning",
+      "predicted": "Coding & Debugging",
+      "confidence": 0.6932265035012231
+    },
+    {
+      "task_id": "S4X-00113",
+      "true": "Architecture & System Design",
+      "predicted": "Coding & Debugging",
+      "confidence": 0.5372037832033376
+    },
+    {
+      "task_id": "S4X-00128",
+      "true": "Analytical/Logical Reasoning",
+      "predicted": "Mathematical Reasoning",
+      "confidence": 0.3870886663976442
+    },
+    {
+      "task_id": "S4X-00131",
+      "true": "Translation",
+      "predicted": "Factual Q&A",
+      "confidence": 0.4843958941887081
+    },
+    {
+      "task_id": "S4X-00134",
+      "true": "Mathematical Reasoning",
+      "predicted": "Factual Q&A",
+      "confidence": 0.5432768216203722
+    },
+    {
+      "task_id": "S4X-00150",
+      "true": "Architecture & System Design",
+      "predicted": "Coding & Debugging",
+      "confidence": 0.8395620331623123
+    },
+    {
+      "task_id": "S4X-00161",
+      "true": "Translation",
+      "predicted": "Summarization",
+      "confidence": 0.6496039232352268
+    },
+    {
+      "task_id": "S4X-00169",
+      "true": "Analytical/Logical Reasoning",
+      "predicted": "Summarization",
+      "confidence": 0.524413039341765
+    },
+    {
+      "task_id": "S4X-00170",
+      "true": "Analytical/Logical Reasoning",
+      "predicted": "Mathematical Reasoning",
+      "confidence": 0.5447575308098751
+    },
+    {
+      "task_id": "S4X-00184",
+      "true": "Architecture & System Design",
+      "predicted": "Coding & Debugging",
+      "confidence": 0.9020803121493479
+    },
+    {
+      "task_id": "S4X-00185",
+      "true": "Summarization",
+      "predicted": "Creative & Open-Ended Generation",
+      "confidence": 0.8287342134439042
+    },
+    {
+      "task_id": "S4X-00193",
+      "true": "Analytical/Logical Reasoning",
+      "predicted": "Summarization",
+      "confidence": 0.5640277744527699
+    },
+    {
+      "task_id": "S4X-00199",
+      "true": "Mathematical Reasoning",
+      "predicted": "Analytical/Logical Reasoning",
+      "confidence": 0.7564177170781369
+    },
+    {
+      "task_id": "S4X-00202",
+      "true": "Analytical/Logical Reasoning",
+      "predicted": "Creative & Open-Ended Generation",
+      "confidence": 0.4684644432011377
+    },
+    {
+      "task_id": "S4X-00208",
+      "true": "Mathematical Reasoning",
+      "predicted": "Factual Q&A",
+      "confidence": 0.8083321335832219
+    },
+    {
+      "task_id": "S4X-00218",
+      "true": "Analytical/Logical Reasoning",
+      "predicted": "Factual Q&A",
+      "confidence": 0.49092858500093844
+    },
+    {
+      "task_id": "S4X-00221",
+      "true": "Mathematical Reasoning",
+      "predicted": "Summarization",
+      "confidence": 0.7406504497245145
+    },
+    {
+      "task_id": "S4X-00230",
+      "true": "Architecture & System Design",
+      "predicted": "Coding & Debugging",
+      "confidence": 0.6501860043364559
+    },
+    {
+      "task_id": "S4X-00241",
+      "true": "Analytical/Logical Reasoning",
+      "predicted": "Factual Q&A",
+      "confidence": 0.5438054159770641
+    },
+    {
+      "task_id": "S4X-00246",
+      "true": "Coding & Debugging",
+      "predicted": "Architecture & System Design",
+      "confidence": 0.6528528232273
+    },
+    {
+      "task_id": "S4X-00278",
+      "true": "Analytical/Logical Reasoning",
+      "predicted": "Factual Q&A",
+      "confidence": 0.8331762640741164
+    }
+  ]
+}

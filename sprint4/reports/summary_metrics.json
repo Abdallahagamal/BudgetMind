@@ -16,9 +16,9 @@
       "Low": 667
     },
     "domain": {
-      "General Knowledge/Cross-Domain": 501,
-      "Language & Communication": 500,
-      "Mathematics & Quantitative": 496,
+      "General Knowledge/Cross-Domain": 496,
+      "Language & Communication": 499,
+      "Mathematics & Quantitative": 502,
       "Software Engineering & Technology": 503
     },
     "type": "250 each"
@@ -46,6 +46,22 @@
       "test_accuracy": 0.8263888888888888,
       "random_macro_f1": 0.9440086943868455,
       "grouped_macro_f1": 0.8241817406923816
+    },
+    "text_embedding_svm": {
+      "model": "MiniLM embedding + TF-IDF (word 1-2, char 2-5), LinearSVC C=0.5 balanced, sigmoid-calibrated (cv=3)",
+      "test_accuracy": 0.8888888888888888,
+      "grouped_macro_f1": 0.887023712954455,
+      "ece": 0.046161347703764344,
+      "grouped_per_class_f1": {
+        "Analytical/Logical Reasoning": 0.7936507936507936,
+        "Architecture & System Design": 0.8955223880597015,
+        "Coding & Debugging": 0.8947368421052632,
+        "Creative & Open-Ended Generation": 0.9230769230769231,
+        "Factual Q&A": 0.9,
+        "Mathematical Reasoning": 0.8285714285714286,
+        "Summarization": 0.9041095890410958,
+        "Translation": 0.9565217391304348
+      }
     }
   },
   "complexity_old_pipeline": {
@@ -64,19 +80,31 @@
     }
   },
   "domain": {
-    "test_accuracy": 0.8298611111111112,
-    "random_macro_f1": 0.9354543282943611,
-    "grouped_macro_f1": 0.8206609195402298,
+    "test_accuracy": 0.7881944444444444,
+    "random_macro_f1": 0.920425633124537,
+    "grouped_macro_f1": 0.782693466862344,
     "grouped_per_class_f1": {
-      "General Knowledge/Cross-Domain": 0.8,
-      "Language & Communication": 0.8533333333333334,
-      "Mathematics & Quantitative": 0.7126436781609196,
-      "Software Engineering & Technology": 0.9166666666666666
+      "General Knowledge/Cross-Domain": 0.7513812154696132,
+      "Language & Communication": 0.7901234567901234,
+      "Mathematics & Quantitative": 0.6956521739130435,
+      "Software Engineering & Technology": 0.8936170212765957
     },
     "svm": {
-      "test_accuracy": 0.8819444444444444,
-      "random_macro_f1": 0.9552086903921766,
-      "grouped_macro_f1": 0.8738181075844991
+      "test_accuracy": 0.8333333333333334,
+      "random_macro_f1": 0.9501771336553946,
+      "grouped_macro_f1": 0.8332394895763735
+    },
+    "text_embedding_svm": {
+      "model": "MiniLM embedding + TF-IDF (word 1-2, char 2-5), LinearSVC C=0.5 balanced, sigmoid-calibrated (cv=3)",
+      "test_accuracy": 0.8333333333333334,
+      "grouped_macro_f1": 0.8315767477203648,
+      "ece": 0.041944252066948406,
+      "grouped_per_class_f1": {
+        "General Knowledge/Cross-Domain": 0.7666666666666667,
+        "Language & Communication": 0.8342857142857143,
+        "Mathematics & Quantitative": 0.775,
+        "Software Engineering & Technology": 0.950354609929078
+      }
     }
   },
   "complexity": {

@@ -1,0 +1,111 @@
+{
+  "dataset": "sprint4 (dataset/train.jsonl + dataset/test.jsonl), rebalanced, text-only complexity labels, DOMAIN re-read from text",
+  "rows": 2288,
+  "sources": 68,
+  "splits": {
+    "train": 1800,
+    "validation": 200,
+    "test": 288
+  },
+  "label_balance_train": {
+    "type": "250 each",
+    "complexity": {
+      "Low": 667,
+      "Medium": 733,
+      "High": 600
+    },
+    "domain": {
+      "Software Engineering & Technology": 503,
+      "Mathematics & Quantitative": 502,
+      "Language & Communication": 499,
+      "General Knowledge/Cross-Domain": 496
+    }
+  },
+  "type": {
+    "model": "MiniLM embedding + TF-IDF, calibrated linear SVM (needs the text as well as the embedding)",
+    "test_accuracy": 0.889,
+    "random_macro_f1": 0.964,
+    "grouped_macro_f1": 0.887,
+    "calibration_error_ece": 0.046,
+    "grouped_per_class_f1": {
+      "Analytical/Logical Reasoning": 0.794,
+      "Architecture & System Design": 0.896,
+      "Coding & Debugging": 0.895,
+      "Creative & Open-Ended Generation": 0.923,
+      "Factual Q&A": 0.9,
+      "Mathematical Reasoning": 0.829,
+      "Summarization": 0.904,
+      "Translation": 0.957
+    },
+    "previous_embedding_only": {
+      "logreg_grouped_macro_f1": 0.806,
+      "svm_grouped_macro_f1": 0.824
+    }
+  },
+  "domain": {
+    "model": "MiniLM embedding + TF-IDF, calibrated linear SVM (needs the text as well as the embedding)",
+    "test_accuracy": 0.833,
+    "random_macro_f1": 0.98,
+    "grouped_macro_f1": 0.832,
+    "calibration_error_ece": 0.042,
+    "grouped_per_class_f1": {
+      "General Knowledge/Cross-Domain": 0.767,
+      "Language & Communication": 0.834,
+      "Mathematics & Quantitative": 0.775,
+      "Software Engineering & Technology": 0.95
+    },
+    "previous_embedding_only": {
+      "logreg_grouped_macro_f1": 0.783,
+      "svm_grouped_macro_f1": 0.833
+    }
+  },
+  "complexity": {
+    "model": "v2: LogReg + gradient boosting on text statistics + NVIDIA scores + embedding, temperature-calibrated",
+    "test_accuracy": 0.653,
+    "grouped_macro_f1": 0.625,
+    "grouped_per_class_f1": {
+      "High": 0.532,
+      "Low": 0.742,
+      "Medium": 0.602
+    },
+    "calibration_error_ece": 0.073,
+    "answer_only_when_confident": {
+      "coverage_85pct": {
+        "accuracy": 0.679
+      },
+      "coverage_76pct": {
+        "accuracy": 0.697
+      },
+      "coverage_68pct": {
+        "accuracy": 0.713
+      },
+      "coverage_57pct": {
+        "accuracy": 0.742
+      }
+    }
+  },
+  "complexity_old_pipeline": {
+    "test_accuracy": 0.483,
+    "random_macro_f1": 0.752,
+    "grouped_macro_f1": 0.47,
+    "grouped_per_class_f1": {
+      "High": 0.48,
+      "Low": 0.617,
+      "Medium": 0.313
+    }
+  },
+  "acceptance_gate": {
+    "model_macro_f1": 0.625,
+    "rule_macro_f1": 0.523,
+    "rule": "NVIDIA score with two cut points tuned on train (strongest simple rule that does not use TYPE)",
+    "margin": 0.102,
+    "verdict": "PASS",
+    "weaker_baselines": {
+      "majority class": 0.212,
+      "TYPE only": 0.314,
+      "prompt length only": 0.37,
+      "frozen embedding + LogReg": 0.464,
+      "text statistics + NVIDIA, no embedding": 0.575
+    }
+  }
+}
